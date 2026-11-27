@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cnss-cotisations",
+    "titre": "CNSS : taux de cotisation du régime non agricole",
+    "impot": "CNSS", "theme": "taux", "contribuables": ["employeur"],
+    "question": "Quel est le taux de cotisation CNSS (régime non agricole) ?",
+    "reponse": "25,75 % au total : environ 16,57 % à la charge de l'employeur et 9,18 % à la charge du salarié, hors cotisation accidents du travail et maladies professionnelles (exclusivement patronale, taux variable selon l'activité).",
+    "detail": [
+      "La CNSS n'est pas un impôt : c'est une obligation sociale, avec ses propres déclarations, taux, sanctions et portails.",
+      "L'assiette comprend en principe les salaires, indemnités et avantages entrant dans l'assiette sociale, sous réserve des exclusions réglementaires."
+    ],
+    "articles": [{ "code": "CNSS", "num": "", "label": "Loi n° 60-30 du 14/12/1960 (article à préciser)" }],
+    "echeance": "Déclaration et paiement trimestriels (fiche cnss-echeances)", "penalite": "Voir fiche cnss-penalites.",
+    "exceptions": ["Régime agricole : régime distinct."],
+    "sources": ["cnss"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Taux relevés par la recherche 2 sur la documentation CNSS. Non relus sur cnss.tn.",
+    "mots_cles": ["cnss", "cotisation", "25,75", "16,57", "9,18", "securite sociale", "charges patronales", "accident du travail"],
+    "mots_ar": ["الصندوق الوطني للضمان الاجتماعي", "الاشتراكات", "الضمان الاجتماعي"]
+  },
+  {
+    "id": "cnss-echeances",
+    "titre": "CNSS : déclaration et paiement trimestriels",
+    "impot": "CNSS", "theme": "échéance", "contribuables": ["employeur"],
+    "question": "Quelle est l'échéance de déclaration et de paiement CNSS ?",
+    "reponse": "Chaque trimestre, au plus tard le 15 du mois suivant la fin du trimestre (15 janvier, avril, juillet, octobre). Échéances particulières : le 20 pour certaines entreprises du BTP à chantiers dispersés, le 25 pour les entreprises totalement exportatrices.",
+    "detail": ["Une page CNSS propre à un régime particulier mentionne la fin du mois suivant le trimestre : vérifier le régime du client.", "La CNSS met à disposition un service de télédéclaration et publie les imprimés de déclaration de salaires (régimes agricole et non agricole)."],
+    "articles": [{ "code": "CNSS", "num": "46", "label": "Loi n° 60-30, art. 46 (selon la recherche 1)" }],
+    "echeance": "15 du mois suivant le trimestre (20 BTP, 25 totalement exportatrices)", "penalite": "Voir fiche cnss-penalites.",
+    "exceptions": ["Régimes particuliers : confirmer sur cnss.tn."],
+    "sources": ["cnss"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Recoupement des deux recherches ; exceptions de régime à clarifier.",
+    "mots_cles": ["cnss", "declaration trimestrielle", "15 janvier", "15 avril", "15 juillet", "15 octobre", "salaires", "trimestre"],
+    "mots_ar": ["التصريح الثلاثي", "الضمان الاجتماعي", "15"],
+    "calc": "echeances"
+  },
+  {
+    "id": "cnss-penalites",
+    "titre": "CNSS : majorations de retard",
+    "impot": "CNSS", "theme": "pénalité", "contribuables": ["employeur"],
+    "question": "Quelles majorations pour un retard de cotisations CNSS ?",
+    "reponse": "1 % par mois ou fraction de mois pour des cotisations déclarées mais non payées. En cas de non-déclaration des salaires, une majoration supplémentaire de 0,5 % par mois s'ajoute, soit 1,5 % au total.",
+    "detail": ["Les majorations CNSS sont distinctes des pénalités fiscales du CDPF.", "Source : loi n° 60-30 modifiée en 2007, selon la recherche 1."],
+    "articles": [{ "code": "CNSS", "num": "", "label": "Loi n° 60-30 modifiée (article à préciser)" }],
+    "echeance": null, "penalite": "1 % par mois ou fraction ; 1,5 % si salaires non déclarés.", "exceptions": [],
+    "sources": ["cnss"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "La recherche 2 mentionne 1 % + une majoration supplémentaire sans la chiffrer. À confirmer sur cnss.tn.",
+    "mots_cles": ["cnss", "majoration", "penalite cnss", "retard cotisations", "1 %", "0,5 %"],
+    "mots_ar": ["الضمان الاجتماعي", "خطية التأخير", "1 %"]
+  },
+  {
+    "id": "cnss-affiliation",
+    "titre": "CNSS : immatriculation d'un salarié",
+    "impot": "CNSS", "theme": "obligation", "contribuables": ["employeur"],
+    "question": "Dans quel délai immatriculer un salarié à la CNSS ?",
+    "reponse": "À vérifier : la documentation CNSS citée par la recherche 2 indique un mois ; une source privée de la recherche 1 donnait 15 jours. Retenir un mois à titre provisoire et confirmer sur cnss.tn.",
+    "detail": ["Distinguer l'affiliation de l'employeur et l'immatriculation de chaque salarié."],
+    "articles": [], "echeance": "Un mois (à confirmer)", "penalite": null, "exceptions": [],
+    "sources": ["cnss"],
+    "statut": "A_VERIFIER", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "A_VERIFIER",
+    "note_verif": "Contradiction 15 jours / 1 mois entre les deux recherches. Article de la loi 60-30 à relever.",
+    "mots_cles": ["cnss", "immatriculation", "affiliation", "embauche", "nouveau salarie", "delai"],
+    "mots_ar": ["الانخراط", "الضمان الاجتماعي", "التسجيل"]
+  }
+]

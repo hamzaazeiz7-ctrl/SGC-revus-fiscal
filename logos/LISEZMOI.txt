@@ -1,0 +1,3 @@
+Les logos SGC officiels (monogramme, horizontal, vertical) ne sont pas encore fournis.
+L'app utilise un monogramme "SG" provisoire dessiné en CSS et des icônes PWA générées.
+Pour intégrer les vrais logos : déposer ici les fichiers PNG transparents (sgc-monogramme-couleur.png, etc.), puis demander la mise à jour.

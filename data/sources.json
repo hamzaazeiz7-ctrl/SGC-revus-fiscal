@@ -1,0 +1,191 @@
+[
+  {
+    "id": "jort-lf2026",
+    "rang": 1,
+    "libelle": "Loi n° 2025-17 du 12/12/2025 portant loi de finances 2026 (JORT n° 148)",
+    "edition": "LF 2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2025/12/Loi2025_17Arabe.pdf",
+    "note": "PDF arabe du JORT n° 148 du 12/12/2025 (jibaya.tn)."
+  },
+  {
+    "id": "code-irpp-is-2026",
+    "rang": 2,
+    "libelle": "Code de l'IRPP et de l'IS — version consolidée (modifications jusqu'à la LF 2025-17)",
+    "edition": "2026",
+    "langue": "fr",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/03/11.pdf",
+    "note": "PDF français de jibaya.tn. Page de téléchargement : jibaya.tn/docs/code-de-lirpp-et-is-2026/"
+  },
+  {
+    "id": "code-tva-2026",
+    "rang": 2,
+    "libelle": "Code de la TVA",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/docs/code-de-la-taxe-sur-la-valeur-ajoutee-2026/",
+    "note": "Édition 2026 signalée en arabe sur jibaya.tn."
+  },
+  {
+    "id": "cdpf-2026",
+    "rang": 2,
+    "libelle": "Code des droits et procédures fiscaux (CDPF) et textes d'application",
+    "edition": "mise à jour janvier 2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/04/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82-%D9%88%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-2026.pdf",
+    "note": "PDF arabe (mise à jour janvier 2026), texte partiellement issu d'OCR."
+  },
+  {
+    "id": "cdet-2026",
+    "rang": 2,
+    "libelle": "Code des droits d'enregistrement et de timbre (CDET)",
+    "edition": "2026",
+    "langue": "fr",
+    "url": "https://jibaya.tn/docs/code-des-droits-denregistrement-et-de-timbre-2026/",
+    "note": ""
+  },
+  {
+    "id": "cfl-2025",
+    "rang": 2,
+    "libelle": "Code de la fiscalité locale (TCL)",
+    "edition": "2025 (édition 2026 non repérée)",
+    "langue": "fr",
+    "url": "https://jibaya.tn/wp-content/uploads/2025/11/Code_FISCALITE-LOCALE-2025.pdf",
+    "note": "Vérifier l'existence d'une édition 2026."
+  },
+  {
+    "id": "recueil-non-incorpores",
+    "rang": 2,
+    "libelle": "Recueil des textes relatifs aux droits et taxes non incorporés dans les codes fiscaux (TFP, FOPROLOS, taxes sectorielles)",
+    "edition": "2026",
+    "langue": "fr",
+    "url": "https://www.finances.gov.tn/fr/cadre-reglementaire-6",
+    "note": "Page du ministère des Finances. Le recueil 2026 se trouve aussi dans la rubrique Docs de jibaya.tn."
+  },
+  {
+    "id": "nc-fortune-13-2026",
+    "rang": 3,
+    "libelle": "Note générale n° 13/2026 — impôt sur la fortune (art. 88 LF 2026)",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/06/مذكرة-عامة-عدد-13-لسنة-2026.pdf",
+    "note": ""
+  },
+  {
+    "id": "nc-css-1-2026",
+    "rang": 3,
+    "libelle": "Note générale n° 1/2026 — contribution sociale de solidarité",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/01/مذكرة-عامة-عدد-1.pdf",
+    "note": ""
+  },
+  {
+    "id": "nc-amnistie-4-2026",
+    "rang": 3,
+    "libelle": "Note générale n° 4/2026 — abandon des pénalités (LF 2026)",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/03/مذكرة-عامة-عدد-04-2.pdf",
+    "note": ""
+  },
+  {
+    "id": "nc-enreg-11-2026",
+    "rang": 3,
+    "libelle": "Note générale n° 11/2026 — enregistrement et timbre (LF 2026)",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/03/مذكرة-عامة-عدد-11.pdf",
+    "note": ""
+  },
+  {
+    "id": "form-mensuelle-2026",
+    "rang": 3,
+    "libelle": "Formulaire de déclaration mensuelle 2026",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/05/mensuelle2026.pdf",
+    "note": "Autres formulaires : jibaya.tn/formulaires-a-telecharger/"
+  },
+  {
+    "id": "form-employeur-2025",
+    "rang": 3,
+    "libelle": "Formulaire de déclaration de l'employeur (exercice 2025)",
+    "edition": "2025",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/03/Imprime-DEC-EMPL-2025.pdf",
+    "note": ""
+  },
+  {
+    "id": "jibaya-formulaires",
+    "rang": 3,
+    "libelle": "Formulaires à télécharger (DGI / jibaya.tn)",
+    "edition": "continu",
+    "langue": "fr",
+    "url": "https://jibaya.tn/formulaires-a-telecharger/",
+    "note": ""
+  },
+  {
+    "id": "cnss",
+    "rang": 3,
+    "libelle": "CNSS — employeurs : déclarations, cotisations, délais",
+    "edition": "continu",
+    "langue": "fr",
+    "url": "https://www.cnss.tn/",
+    "note": "Loi n° 60-30 du 14/12/1960 relative aux régimes de sécurité sociale. Pages exactes à reporter."
+  },
+  {
+    "id": "rne",
+    "rang": 3,
+    "libelle": "Registre national des entreprises (RNE) — loi n° 2018-52",
+    "edition": "continu",
+    "langue": "fr",
+    "url": "https://www.registre-entreprises.tn/",
+    "note": "Dépôt des états financiers et registre des bénéficiaires effectifs."
+  },
+  {
+    "id": "dgi-avril-2026",
+    "rang": 4,
+    "libelle": "Calendrier DGI d'avril 2026 (relayé par la presse)",
+    "edition": "31/03/2026",
+    "langue": "fr",
+    "url": "https://fr.allafrica.com/stories/202603310704.html",
+    "note": "Presse relayant un communiqué de la DGI : sert d'illustration, pas de base légale."
+  },
+  {
+    "id": "dgi-nov-2026",
+    "rang": 4,
+    "libelle": "Calendrier DGI de novembre 2026 (relayé par la presse)",
+    "edition": "01/11/2026",
+    "langue": "fr",
+    "url": "https://fr.allafrica.com/stories/202611010013.html",
+    "note": "Presse relayant un communiqué de la DGI : sert d'illustration, pas de base légale."
+  },
+  {
+    "id": "plf-2027-presse",
+    "rang": 4,
+    "libelle": "PLF 2027 — adoption en commissions (presse)",
+    "edition": "26/11/2026",
+    "langue": "fr",
+    "url": "https://www.leconomistemaghrebin.com/2026/11/26/loi-de-finances-2027-adoption-en-commissions-du-plf/",
+    "note": "Projet non promulgué."
+  },
+  {
+    "id": "jort-lf2025",
+    "rang": 1,
+    "libelle": "Loi n° 2024-48 du 9/12/2024 portant loi de finances 2025 (JORT n° 149 du 10/12/2024)",
+    "edition": "LF 2025",
+    "langue": "fr",
+    "url": "https://jibaya.tn/wp-content/uploads/2024/12/Loi2024_48.pdf",
+    "note": "PDF français de jibaya.tn."
+  },
+  {
+    "id": "nc-efacture-2-2026",
+    "rang": 3,
+    "libelle": "Note générale n° 2/2026 — extension de la facturation électronique aux prestations de services",
+    "edition": "2026",
+    "langue": "ar",
+    "url": "https://jibaya.tn/wp-content/uploads/2026/01/مذكرة-عامة-عدد-2-لسنة-2026.pdf",
+    "note": ""
+  }
+]

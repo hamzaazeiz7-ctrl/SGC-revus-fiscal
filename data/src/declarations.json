@@ -1,0 +1,225 @@
+[
+  {
+    "id": "ech-mensuelle-pf",
+    "titre": "Déclaration mensuelle des personnes physiques",
+    "impot": "DECLARATIONS", "theme": "échéance", "contribuables": ["PF"],
+    "question": "Quand une personne physique dépose-t-elle sa déclaration mensuelle (TVA, retenues, TCL, TFP, FOPROLOS, timbre) ?",
+    "reponse": "Au plus tard le 15 du mois suivant la période. Si le 15 est un jour non ouvrable, la DGI reporte l'échéance au premier jour ouvrable suivant.",
+    "detail": [
+      "La déclaration mensuelle regroupe, selon le cas, la TVA, les retenues à la source, la TCL, la TFP, le FOPROLOS, le droit de timbre et le droit de consommation.",
+      "Exemple publié par la DGI : en novembre 2026, le 15 tombait un dimanche et l'échéance des personnes physiques est passée au lundi 16.",
+      "Le 15 avril 2026, la DGI a aussi fixé la déclaration trimestrielle des contribuables en régime forfaitaire."
+    ],
+    "articles": [],
+    "echeance": "15 du mois suivant (report au jour ouvrable suivant selon la pratique DGI)",
+    "penalite": "Retard : CDPF art. 81 (fiche pen-81-spontane).",
+    "exceptions": ["Régime forfaitaire : périodicité trimestrielle ou semestrielle pour certaines taxes et retenues. La périodicité dépend du contribuable, pas de l'impôt."],
+    "sources": ["code-irpp-is-2026", "code-tva-2026", "form-mensuelle-2026", "dgi-avril-2026", "dgi-nov-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Date confirmée par les calendriers DGI relayés par la presse. Article exact à reporter depuis le Code TVA et le Code IRPP/IS.",
+    "mots_cles": ["declaration mensuelle", "15 du mois", "echeance mensuelle", "personne physique", "tva mensuelle"],
+    "mots_ar": ["التصريح الشهري", "الأداءات", "الأشخاص الطبيعيين"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-mensuelle-pm-tele",
+    "titre": "Déclaration mensuelle des personnes morales télédéclarantes",
+    "impot": "DECLARATIONS", "theme": "échéance", "contribuables": ["PM"],
+    "question": "Quelle est l'échéance mensuelle d'une société soumise ou adhérente à la télédéclaration et au télépaiement ?",
+    "reponse": "Le 20 du mois suivant, avec report au premier jour ouvrable si le 20 tombe un jour non ouvrable.",
+    "detail": [
+      "Le délai a été ramené du 28 au 20 pour les personnes morales adhérant à la télédéclaration et au télépaiement, à partir des déclarations dues en janvier 2024.",
+      "Le calendrier DGI d'avril 2026 retient le 20 avril pour ces sociétés."
+    ],
+    "articles": [{ "code": "LF2024", "num": "69", "label": "LF 2024 (loi n° 2023-13), art. 69" }],
+    "echeance": "20 du mois suivant",
+    "penalite": "Retard : CDPF art. 81. Dépôt papier alors que la télédéclaration est obligatoire : art. 81 bis (fiche pen-81bis-papier).",
+    "exceptions": ["Les sociétés qui ne sont pas tenues à la télédéclaration restent au 28 (fiche ech-mensuelle-pm-papier)."],
+    "sources": ["code-irpp-is-2026", "dgi-avril-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": "2024-01-01", "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Article de la LF 2024 cité par la recherche 1 : à contrôler dans le texte. Confirmé par le calendrier DGI d'avril 2026 (presse).",
+    "mots_cles": ["teledeclaration", "telepaiement", "20 du mois", "personne morale", "societe"],
+    "mots_ar": ["التصريح عن بعد", "الدفع عن بعد", "الشركات"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-mensuelle-pm-papier",
+    "titre": "Déclaration mensuelle des personnes morales non télédéclarantes",
+    "impot": "DECLARATIONS", "theme": "échéance", "contribuables": ["PM"],
+    "question": "Quelle est l'échéance mensuelle d'une société qui n'est pas soumise à la télédéclaration ?",
+    "reponse": "Le 28 du mois suivant, avec report au premier jour ouvrable suivant si le 28 tombe un week-end ou un jour férié.",
+    "detail": [
+      "Exemple publié par la DGI : en novembre 2026, le 28 tombait un samedi, l'échéance est passée au lundi 30.",
+      "Une société qui doit télédéclarer et dépose sur papier s'expose à l'amende de l'article 81 bis."
+    ],
+    "articles": [],
+    "echeance": "28 du mois suivant",
+    "penalite": "Retard : CDPF art. 81.",
+    "exceptions": ["Régimes forfaitaires : périodicité propre au contribuable."],
+    "sources": ["code-irpp-is-2026", "code-tva-2026", "dgi-nov-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Article exact à reporter depuis le Code TVA et le Code IRPP/IS.",
+    "mots_cles": ["28 du mois", "declaration mensuelle", "personne morale", "papier", "societe"],
+    "mots_ar": ["التصريح الشهري", "28"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-report-non-ouvrable",
+    "titre": "Report des échéances tombant un jour non ouvrable",
+    "impot": "DECLARATIONS", "theme": "échéance", "contribuables": ["tous"],
+    "question": "Que se passe-t-il quand une échéance tombe un samedi, un dimanche ou un jour férié ?",
+    "reponse": "La DGI publie chaque mois un calendrier qui reporte l'échéance au premier jour ouvrable suivant, sans pénalité. Aucun article du CDPF fondant ce report n'a été identifié : c'est une pratique administrative.",
+    "detail": [
+      "Exemples DGI : le 25 avril 2026 (samedi), échéance IRPP des commerçants reportée au lundi 27 avril. En novembre 2026 : 15 (dimanche) vers lundi 16, 28 (samedi) vers lundi 30, 20 (vendredi) inchangé.",
+      "Les communiqués parlent tantôt de « dimanche ou jour férié », tantôt de « repos hebdomadaire ». Le calculateur de l'app traite le samedi et le dimanche comme non ouvrables.",
+      "Les fêtes religieuses dépendent de l'observation de la lune : leurs dates dans l'app sont prévisionnelles."
+    ],
+    "articles": [],
+    "echeance": "Premier jour ouvrable suivant (pratique DGI)",
+    "penalite": null,
+    "exceptions": ["Générer l'échéance théorique à partir du Code, puis la confronter chaque mois au calendrier DGI publié."],
+    "sources": ["dgi-avril-2026", "dgi-nov-2026"],
+    "statut": "DOCTRINE", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "A_VERIFIER",
+    "note_verif": "Aucun article de base légale identifié dans les deux recherches. À afficher comme « selon la pratique de la DGI ».",
+    "mots_cles": ["report echeance", "jour ferie", "week-end", "samedi", "dimanche", "jour ouvrable"],
+    "mots_ar": ["يوم عطلة", "تمديد الأجل", "آخر أجل"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-is-annuelle",
+    "titre": "Déclaration annuelle de l'IS",
+    "impot": "IS", "theme": "échéance", "contribuables": ["PM"],
+    "question": "Quand une société dépose-t-elle sa déclaration annuelle d'IS ?",
+    "reponse": "Le 25 mars pour un exercice clos le 31 décembre. Sinon, le 25e jour du 3e mois suivant la clôture.",
+    "detail": [
+      "Le même délai s'applique à la retenue de l'article 52 I c bis (revenus distribués).",
+      "Sociétés soumises à l'audit légal : si elles déposent avant l'approbation des comptes, la déclaration est provisoire. Elle peut être modifiée dans les 15 jours de l'approbation ou de la certification, et au plus tard le 25e jour du 3e mois suivant l'échéance ci-dessus (25 juin pour une clôture au 31 décembre).",
+      "Le 25 juin n'est pas le délai de dépôt de l'IS des sociétés auditées : c'est la limite pour modifier une déclaration provisoire."
+    ],
+    "articles": [{ "code": "IRPP-IS", "num": "60", "label": "Code IRPP/IS art. 60 I-2" }],
+    "echeance": "25 mars (clôture 31/12) ; sinon 25e jour du 3e mois après la clôture",
+    "penalite": "Retard de dépôt ou de paiement : CDPF art. 81 et suivants.",
+    "exceptions": ["Entreprises totalement exportatrices : un dépôt possible jusqu'au 30 juin est évoqué par une source privée, non confirmé dans le Code. Ne pas appliquer sans vérification."],
+    "sources": ["code-irpp-is-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Extrait de l'art. 60 contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+    "mots_cles": ["declaration is", "25 mars", "impot societes", "declaration provisoire", "cloture decalee", "exercice"],
+    "mots_ar": ["الضريبة على الشركات", "التصريح السنوي", "25 مارس"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-irpp-annuelle",
+    "titre": "Déclaration annuelle de l'IRPP : dates par catégorie de revenus",
+    "impot": "IRPP", "theme": "échéance", "contribuables": ["PF"],
+    "question": "À quelle date une personne physique doit-elle déposer sa déclaration annuelle d'IRPP ?",
+    "reponse": "La date dépend de la nature des revenus : 25 février, 25 avril, 25 mai, 25 juillet, 25 août ou 5 décembre. Un exercice clos à une autre date que le 31 décembre : 25e jour du 3e mois suivant la clôture.",
+    "detail": [
+      "25 février : capitaux mobiliers, valeurs mobilières, revenus fonciers ou de source étrangère (hors salaires et pensions).",
+      "25 avril : commerçants. 25 mai : prestataires de services, industriels, professions non commerciales, plusieurs activités ou plusieurs catégories de revenus.",
+      "25 juillet : artisans. 25 août : agriculture et pêche. 5 décembre : salariés, pensionnés et bénéficiaires de rentes viagères.",
+      "Le cumul de catégories se règle par les rattachements prévus à l'art. 60 : par exemple un artisan qui perçoit aussi des revenus de capitaux suit le 25 juillet.",
+      "La déclaration reste obligatoire même en cas d'exonération totale au titre d'un avantage fiscal."
+    ],
+    "articles": [{ "code": "IRPP-IS", "num": "60", "label": "Code IRPP/IS art. 60 I-1" }],
+    "echeance": "25/02, 25/04, 25/05, 25/07, 25/08 ou 05/12 selon la catégorie",
+    "penalite": "Retard : CDPF art. 81 et suivants.",
+    "exceptions": ["Décès, départ définitif : règles spéciales de l'art. 60 (délai pouvant atteindre 6 mois en cas de décès, selon la recherche 2)."],
+    "sources": ["code-irpp-is-2026", "dgi-avril-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Dates de l'art. 60 contrôlées sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+    "mots_cles": ["declaration irpp", "impot sur le revenu", "25 avril", "25 mai", "artisan", "salarie", "commercant", "bnc", "5 decembre"],
+    "mots_ar": ["الضريبة على دخل الأشخاص الطبيعيين", "التصريح السنوي", "الأجراء"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-employeur",
+    "titre": "Déclaration annuelle de l'employeur",
+    "impot": "RAS", "theme": "échéance", "contribuables": ["employeur", "PM", "PF"],
+    "question": "Quelle est la date limite de la déclaration annuelle de l'employeur ?",
+    "reponse": "Le 30 avril de chaque année, pour les débiteurs de sommes soumises à retenue et les entreprises soumises à l'avance.",
+    "detail": [
+      "Le 30 avril est confirmé par le Code IRPP/IS consolidé (art. 55 III) et par le calendrier DGI d'avril 2026.",
+      "Contradiction levée : la recherche 1 donnait le 28 février, ce qui n'est pas la règle actuelle.",
+      "Le certificat de retenue est, lui, délivré à l'occasion de chaque paiement (art. 55 I)."
+    ],
+    "articles": [{ "code": "IRPP-IS", "num": "55", "label": "Code IRPP/IS art. 55 III" }],
+    "echeance": "30 avril de chaque année",
+    "penalite": "Retard ou défaut : CDPF (amendes administratives, art. 81 et suivants selon le cas).",
+    "exceptions": [],
+    "sources": ["code-irpp-is-2026", "form-employeur-2025", "dgi-avril-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 55 III contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+    "mots_cles": ["declaration employeur", "30 avril", "declaration annuelle employeur", "retenue", "salaires"],
+    "mots_ar": ["تصريح المؤجر", "30 أفريل"],
+    "calc": "echeances"
+  },
+  {
+    "id": "ech-acomptes",
+    "titre": "Acomptes provisionnels (IS et IRPP)",
+    "impot": "IS", "theme": "échéance", "contribuables": ["PM", "PF"],
+    "question": "Combien d'acomptes provisionnels, de quel montant et à quelles dates ?",
+    "reponse": "Trois acomptes de 30 % chacun de l'impôt de l'année précédente, à partir de la 2e année d'activité. Ils sont payés pendant les 28 premiers jours (sociétés) ou les 25 premiers jours (personnes physiques) du 6e, 9e et 12e mois suivant la clôture.",
+    "detail": [
+      "Pour une clôture au 31 décembre : sociétés les 28 juin, 28 septembre et 28 décembre ; personnes physiques les 25 juin, 25 septembre et 25 décembre.",
+      "Certains sites privés indiquent le 25 pour les sociétés : c'est faux, le délai de 25 jours ne vaut que pour les personnes physiques.",
+      "Assujettis : sociétés passibles de l'IS et personnes physiques exerçant une activité commerciale ou une profession non commerciale."
+    ],
+    "articles": [{ "code": "IRPP-IS", "num": "51", "label": "Code IRPP/IS art. 51" }],
+    "echeance": "28 (PM) ou 25 (PF) des 6e, 9e et 12e mois suivant la clôture",
+    "penalite": "Retard de paiement : CDPF art. 81.",
+    "exceptions": [
+      "Exclus : exploitants de l'agriculture et de la pêche, entreprises au régime forfaitaire (art. 44 bis).",
+      "Les artisans personnes physiques sont exonérés du premier acompte. Aucune exonération équivalente pour les personnes morales."
+    ],
+    "sources": ["code-irpp-is-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 51 contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Cas des sociétés télédéclarantes : à vérifier.",
+    "mots_cles": ["acompte", "acomptes provisionnels", "avance", "30 %", "28 juin", "provisionnel", "deuxieme annee"],
+    "mots_ar": ["القسط الاحتياطي", "الأقساط الاحتياطية"],
+    "calc": "acomptes"
+  },
+  {
+    "id": "decl-existence-cessation",
+    "titre": "Déclaration d'existence (« patente ») et cessation d'activité",
+    "impot": "DECLARATIONS", "theme": "obligation", "contribuables": ["tous"],
+    "question": "Quelles sont les obligations pour ouvrir ou fermer un identifiant fiscal (patente, carte d'identification fiscale) ?",
+    "reponse": "La déclaration d'existence se dépose avant le commencement de l'activité. En cas de cessation ou de cession définitive, la déclaration se dépose dans les 15 jours, avec restitution de la carte d'identification fiscale.",
+    "detail": [
+      "Dans le langage courant, « patente » désigne l'existence fiscale ou la carte d'identification fiscale.",
+      "Les retenues à la source non encore reversées doivent être régularisées lors de la cessation.",
+      "Depuis 2026, un arrêté du 12 février 2026 encadre la déclaration d'existence à distance des sociétés (identité numérique ou certificat électronique ; professionnels habilités).",
+      "La déclaration des personnes morales est accompagnée des actes constitutifs et, selon l'activité, des autorisations ou agréments."
+    ],
+    "articles": [{ "code": "IRPP-IS", "num": "56", "label": "Code IRPP/IS art. 56 (existence)" }, { "code": "IRPP-IS", "num": "58", "label": "Code IRPP/IS art. 58 (cessation)" }],
+    "echeance": "Avant le début d'activité ; 15 jours après la cessation",
+    "penalite": "Défaut de déclaration d'existence : amende de 1 000 à 50 000 DT (CDPF, article à préciser).",
+    "exceptions": ["Les associations sont aussi visées, quel que soit leur régime d'imposition."],
+    "sources": ["code-irpp-is-2026", "cdpf-2026"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Source : recherche 2 (articles 56 et 58 cités). Article du CDPF pour l'amende à relever. La recherche 1 n'avait pas vérifié le délai.",
+    "mots_cles": ["patente", "carte d'identification fiscale", "carte fiscale", "matricule fiscal", "declaration d'existence", "identifiant fiscal", "cessation", "fermeture", "debut activite"],
+    "mots_ar": ["التصريح بالوجود", "المعرف الجبائي", "بطاقة التعريف الجبائية", "غلق النشاط", "بداية النشاط"]
+  },
+  {
+    "id": "rne-etats-financiers",
+    "titre": "Dépôt des états financiers au RNE",
+    "impot": "AUTRE", "theme": "obligation", "contribuables": ["PM", "PF"],
+    "question": "Quand déposer les états financiers au Registre national des entreprises ?",
+    "reponse": "À la fin du 7e mois suivant la clôture, soit le 31 juillet pour une clôture au 31 décembre. Dépôt exclusivement en ligne.",
+    "detail": [
+      "Ce n'est pas une obligation fiscale stricto sensu, mais elle figure dans le calendrier d'un cabinet.",
+      "Le dépôt comprend les états financiers, le rapport du commissaire aux comptes le cas échéant et la liste actualisée des associés.",
+      "Le registre des bénéficiaires effectifs se met à jour lors de l'immatriculation et de chaque modification."
+    ],
+    "articles": [{ "code": "RNE", "num": "32", "label": "Loi n° 2018-52, art. 32" }],
+    "echeance": "Fin du 7e mois suivant la clôture (31 juillet pour 31/12)",
+    "penalite": "50 % des frais par mois de retard : 25 DT par mois (personne morale), 10 DT par mois (personne physique). Bénéficiaires effectifs : amende de 1 000 à 10 000 DT.",
+    "exceptions": [],
+    "sources": ["rne"],
+    "statut": "EN_VIGUEUR", "valid_from": null, "valid_to": null, "verifie_le": "2026-11-26", "confiance": "SECONDAIRE",
+    "note_verif": "Source : recherche 1 (presse spécialisée). Texte de la loi 2018-52 à contrôler.",
+    "mots_cles": ["rne", "registre national des entreprises", "etats financiers", "31 juillet", "beneficiaires effectifs", "depot comptes"],
+    "mots_ar": ["السجل الوطني للمؤسسات", "القوائم المالية", "31 جويلية"],
+    "calc": "echeances"
+  }
+]

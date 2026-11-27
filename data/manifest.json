@@ -1,0 +1,20 @@
+{
+ "version": "2026.11.26-m1",
+ "genere_le": "2026-11-27T14:06:23.934Z",
+ "nb_fiches": 45,
+ "par_statut": {
+  "EN_VIGUEUR": 38,
+  "TRANSITOIRE": 1,
+  "EXPIRE": 1,
+  "ABROGE": 1,
+  "PROJET": 1,
+  "DOCTRINE": 1,
+  "A_VERIFIER": 2
+ },
+ "par_confiance": {
+  "OFFICIEL_VERIFIE": 22,
+  "SECONDAIRE": 18,
+  "A_VERIFIER": 5
+ },
+ "hash": "33d6d693642d9207"
+}

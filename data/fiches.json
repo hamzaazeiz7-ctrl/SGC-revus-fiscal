@@ -1,0 +1,2377 @@
+[
+ {
+  "detail": [
+   "Art. 20 §1 : 200 DT pour les donations d'immeubles (propriété, nue-propriété ou usufruit) entre ascendants, descendants et conjoints. Art. 49 : même hausse pour les immeubles non immatriculés (NC 11/2026).",
+   "Art. 54 : l'abrogation de l'art. 45 LF 2019 supprime aussi la pénalité de 20 % (minimum 1 000 DT). Les autres textes sur la limitation des paiements en espèces restent applicables.",
+   "Art. 48 : le droit dû pour le service d'enregistrement tardif (après prescription) est de 3 % de la valeur de l'immeuble, sans l'actualisation de 10 % par an applicable jusqu'à fin 2025 (NC 11/2026). Le détail du minimum est à relire dans l'art. 48.",
+   "50 % du droit d'inscription foncière sur donations est affecté au compte de diversification des sources de la sécurité sociale (art. 20 LF 2026)."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "20",
+    "label": "LF 2026, art. 20"
+   },
+   {
+    "code": "LF2026",
+    "num": "30",
+    "label": "LF 2026, art. 30"
+   },
+   {
+    "code": "LF2026",
+    "num": "48",
+    "label": "LF 2026, art. 48"
+   },
+   {
+    "code": "LF2026",
+    "num": "49",
+    "label": "LF 2026, art. 49"
+   },
+   {
+    "code": "LF2026",
+    "num": "54",
+    "label": "LF 2026, art. 54"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "enregistrement",
+   "donation",
+   "immeuble",
+   "200 dinars",
+   "inscription fonciere",
+   "especes",
+   "paiement en especes",
+   "pret agriculteur",
+   "art 45 lf 2019",
+   "non immatricule"
+  ],
+  "mots_ar": [
+   "التسجيل",
+   "هبة",
+   "الترسيم العقاري",
+   "الأموال نقدا",
+   "الفصل 54"
+  ],
+  "id": "enreg-lf2026",
+  "titre": "Droits d'enregistrement : nouveautés de la LF 2026",
+  "impot": "AUTRE",
+  "theme": "nouveauté",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quels changements d'enregistrement et de timbre la LF 2026 a-t-elle apportés ?",
+  "reponse": "Depuis le 1er janvier 2026 : le droit d'inscription foncière sur les donations d'immeubles entre ascendants, descendants et conjoints passe de 100 à 200 DT ; le droit sur le transfert et le partage d'immeubles non immatriculés passe aussi de 100 à 200 DT ; les prêts aux petits agriculteurs et petits pêcheurs sont exonérés d'enregistrement ; l'interdiction des paiements en espèces pour les cessions d'immeubles, fonds de commerce et véhicules (art. 45 LF 2019) est abrogée.",
+  "sources": [
+   "jort-lf2026",
+   "nc-enreg-11-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 20 et 54 relus dans le JORT n° 148 le 27/11/2026 ; art. 30, 48 et 49 d'après la note générale n° 11/2026 (lecture assistée, à relire)."
+ },
+ {
+  "detail": [
+   "Première application : patrimoine détenu au 1er janvier 2026, déclaration due fin juin 2026 (art. 88 §5, art. 110 LF 2026).",
+   "Les biens situés en Tunisie sont concernés quelle que soit la résidence ; le résident est aussi taxé sur ses biens à l'étranger, sous réserve des conventions de non-double imposition.",
+   "Assiette : immeubles, fonds de commerce, meubles de toute nature, après déduction des dettes garanties par un droit réel (hypothèque, nantissement, privilège), sauf garanties au profit de sociétés.",
+   "Les biens des enfants mineurs à charge sont déclarés avec ceux du parent ; les enfants majeurs déclarent séparément (NC 13/2026).",
+   "Lieu de dépôt : établissement principal pour les exploitants, sinon résidence principale (art. 88 §6). Contrôle, pénalités et contentieux : règles du CDPF."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "88",
+    "label": "LF 2026, art. 88"
+   },
+   {
+    "code": "LF2026",
+    "num": "110",
+    "label": "LF 2026, art. 110 (entrée en vigueur)"
+   }
+  ],
+  "echeance": "Fin juin de chaque année (valeur au 1er janvier)",
+  "penalite": "Régime du CDPF (retard de déclaration ou de paiement : voir pen-81-spontane)",
+  "exceptions": [
+   "Exclus : résidence principale et son mobilier ; immeubles, meubles et fonds exploités à titre professionnel ; véhicules non utilitaires de 12 CV ou moins ; fonds déposés en banque, établissement financier ou à la Poste.",
+   "L'exonération des biens professionnels suppose qu'ils figurent à l'actif comptable ou génèrent un revenu déclaré (NC 13/2026). Titres : exonérés si affectés à l'usage professionnel (détention d'au moins 50 % du capital, selon la note)."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "impot sur la fortune",
+   "fortune",
+   "patrimoine",
+   "3 millions",
+   "5 millions",
+   "article 88",
+   "lf 2026",
+   "fin juin",
+   "isf"
+  ],
+  "mots_ar": [
+   "الضريبة على الثروة",
+   "الفصل 88",
+   "مذكرة عامة عدد 13"
+  ],
+  "id": "fortune-lf2026",
+  "titre": "Impôt sur la fortune (depuis 2026)",
+  "impot": "AUTRE",
+  "theme": "nouveauté",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "Qui paie l'impôt sur la fortune, à quel taux et quand ?",
+  "reponse": "Impôt annuel sur le patrimoine net des personnes physiques détenu au 1er janvier (art. 88 LF 2026) : 0,5 % pour un patrimoine de 3 à 5 millions de dinars, 1 % au-delà de 5 millions. Déclaration et paiement au plus tard à fin juin de chaque année.",
+  "sources": [
+   "jort-lf2026",
+   "nc-fortune-13-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 88 relu dans le JORT n° 148 du 12/12/2025 : le délai est « موفى شهر جوان » (fin juin). Le mot est illisible dans l'extraction de la note n° 13/2026 ; la contradiction fin mai / fin juin est levée en faveur de fin juin. Lecture assistée, à relire."
+ },
+ {
+  "id": "plf-2027",
+  "titre": "PLF 2027 : mesures annoncées (projet)",
+  "impot": "AUTRE",
+  "theme": "nouveauté",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelles mesures du projet de loi de finances 2027 sont à suivre ?",
+  "reponse": "PROJET, non applicable : le PLF 2027 a été adopté le 25 novembre 2026 par les commissions des finances de l'ARP et du CNRD, le vote en plénière reste à venir. Ne rien appliquer avant la promulgation et la publication au JORT.",
+  "detail": [
+   "Mesures citées par la presse : exonération reconduite pour les entreprises créées entre 2027 et 2030 (hors secteurs exclus), transmission semestrielle au fisc des listes de clients par les plateformes de livraison, allègement pour les auto-entrepreneurs, droits de douane de 10 % sur les smartphones, taxe de voyage portée de 60 à 80 DT.",
+   "Le ministre affirme qu'aucun taux d'imposition n'augmente.",
+   "L'UTICA demande de prolonger jusqu'au 31/12/2028 l'abandon des pénalités de retard : proposition, non adoptée."
+  ],
+  "articles": [],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "plf-2027-presse"
+  ],
+  "statut": "PROJET",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Source presse. À remplacer par les fiches de la LF 2027 dès publication au JORT.",
+  "mots_cles": [
+   "plf 2027",
+   "projet de loi de finances",
+   "loi de finances 2027",
+   "projet",
+   "lf 2027"
+  ],
+  "mots_ar": [
+   "مشروع قانون المالية 2027"
+  ]
+ },
+ {
+  "id": "rne-etats-financiers",
+  "titre": "Dépôt des états financiers au RNE",
+  "impot": "AUTRE",
+  "theme": "obligation",
+  "contribuables": [
+   "PM",
+   "PF"
+  ],
+  "question": "Quand déposer les états financiers au Registre national des entreprises ?",
+  "reponse": "À la fin du 7e mois suivant la clôture, soit le 31 juillet pour une clôture au 31 décembre. Dépôt exclusivement en ligne.",
+  "detail": [
+   "Ce n'est pas une obligation fiscale stricto sensu, mais elle figure dans le calendrier d'un cabinet.",
+   "Le dépôt comprend les états financiers, le rapport du commissaire aux comptes le cas échéant et la liste actualisée des associés.",
+   "Le registre des bénéficiaires effectifs se met à jour lors de l'immatriculation et de chaque modification."
+  ],
+  "articles": [
+   {
+    "code": "RNE",
+    "num": "32",
+    "label": "Loi n° 2018-52, art. 32"
+   }
+  ],
+  "echeance": "Fin du 7e mois suivant la clôture (31 juillet pour 31/12)",
+  "penalite": "50 % des frais par mois de retard : 25 DT par mois (personne morale), 10 DT par mois (personne physique). Bénéficiaires effectifs : amende de 1 000 à 10 000 DT.",
+  "exceptions": [],
+  "sources": [
+   "rne"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Source : recherche 1 (presse spécialisée). Texte de la loi 2018-52 à contrôler.",
+  "mots_cles": [
+   "rne",
+   "registre national des entreprises",
+   "etats financiers",
+   "31 juillet",
+   "beneficiaires effectifs",
+   "depot comptes"
+  ],
+  "mots_ar": [
+   "السجل الوطني للمؤسسات",
+   "القوائم المالية",
+   "31 جويلية"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "detail": [
+   "Grande surface : surface bâtie supérieure à 3 000 m² ou surface de vente supérieure à 1 500 m², autorisée selon le code de l'aménagement du territoire et l'arrêté de 2013 modifié en 2017 (NC 11/2026).",
+   "Pour une facture de grande surface de moins de 50 DT, le nouveau tarif ne vise pas la tranche : le droit général de 1 DT reste la lecture la plus naturelle, à confirmer.",
+   "Cahiers des charges sans timbre spécifique : 20 DT par cahier (art. 117 II n° 10 bis), payés contre récépissé du receveur des finances et perçus au dépôt.",
+   "Autres droits de la LF 2026 (art. 20) : 0,100 DT en plus sur chaque recharge de téléphone mobile de 5 DT ou plus ; 40 % du prix de participation sur les jeux et concours en ligne (renvoi à l'art. 17 LF 2025)."
+  ],
+  "articles": [
+   {
+    "code": "CDET",
+    "num": "117 I n° 6",
+    "label": "CDET art. 117 I n° 6"
+   },
+   {
+    "code": "CDET",
+    "num": "117 I n° 6 bis",
+    "label": "CDET art. 117 I n° 6 bis (nouveau)"
+   },
+   {
+    "code": "LF2026",
+    "num": "20",
+    "label": "LF 2026, art. 20"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [
+   "L'État, les collectivités et établissements publics administratifs restent exonérés du droit sur cahiers des charges lorsqu'ils le supportent seuls (art. 118 CDET, NC 11/2026)."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "timbre",
+   "droit de timbre",
+   "facture",
+   "1 dinar",
+   "1,5 dinar",
+   "2 dinars",
+   "grande surface",
+   "cahier des charges",
+   "recharge",
+   "enregistrement",
+   "cdet"
+  ],
+  "mots_ar": [
+   "معلوم الطابع الجبائي",
+   "الفاتورة",
+   "المساحات التجارية الكبرى",
+   "كراسات الشروط",
+   "التسجيل"
+  ],
+  "id": "timbre-facture",
+  "titre": "Droit de timbre sur les factures (depuis 2026)",
+  "impot": "AUTRE",
+  "theme": "taux",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quel est le droit de timbre sur une facture en 2026 ?",
+  "reponse": "Facture ordinaire : 1 DT par facture (art. 117 I n° 6 du CDET), sauf factures de téléphone et d'internet. Depuis le 1er janvier 2026, les factures émises par les grandes surfaces commerciales supportent 1,500 DT si leur montant est de 50 à 100 DT, et 2,000 DT au-delà de 100 DT (art. 117 I n° 6 bis, créé par l'art. 20 LF 2026).",
+  "sources": [
+   "jort-lf2026",
+   "nc-enreg-11-2026",
+   "cdet-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Montants de l'art. 20 relus dans le JORT n° 148 le 27/11/2026 et recoupés avec la note générale n° 11/2026 (lecture assistée, à relire). Le tarif de 1 DT par facture est celui que rappelle la note ; le tableau complet de l'art. 117 n'a pas été relu."
+ },
+ {
+  "id": "ctrl-prescription",
+  "titre": "Prescription fiscale : délai de reprise et restitution",
+  "impot": "CDPF",
+  "theme": "contrôle",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quel est le délai de prescription (reprise) de l'administration et celui de restitution ?",
+  "reponse": "Reprise : 4 ans pour les impôts déclarés, 10 ans pour les impôts non déclarés. Restitution d'impôt indûment payé : 3 ans.",
+  "detail": [
+   "Cas particuliers : 6 ans pour certains impôts déclarés dont le montant n'excède pas le minimum d'impôt ; 10 ans pour les droits de timbre.",
+   "La prescription peut être interrompue (notification de vérification, actes de procédure, art. 27). Distinguer prescription théorique et prescription après interruption.",
+   "Exercice décalé : le délai se calcule à partir de l'année civile de clôture."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "19",
+    "label": "CDPF art. 19"
+   },
+   {
+    "code": "CDPF",
+    "num": "27",
+    "label": "CDPF art. 27"
+   },
+   {
+    "code": "CDPF",
+    "num": "28",
+    "label": "CDPF art. 28"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Recoupement des deux recherches (FAQ du ministère). Non relu dans le texte consolidé 2026.",
+  "mots_cles": [
+   "prescription",
+   "delai de reprise",
+   "4 ans",
+   "10 ans",
+   "restitution",
+   "interruption",
+   "article 19",
+   "article 28"
+  ],
+  "mots_ar": [
+   "التقادم",
+   "الفصل 19",
+   "الفصل 28",
+   "استرجاع الأداء"
+  ]
+ },
+ {
+  "id": "ctrl-reponse-44",
+  "titre": "Réponse aux résultats d'une vérification fiscale (CDPF art. 44)",
+  "impot": "CDPF",
+  "theme": "contrôle",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "De combien de temps dispose le contribuable pour répondre aux résultats de la vérification ?",
+  "reponse": "45 jours à compter de la notification, par écrit.",
+  "detail": [
+   "Les anciennes éditions et certaines sources indiquent 30 jours : le texte consolidé de janvier 2026 indique 45 jours (article modifié par l'art. 31 de la loi n° 2014-59).",
+   "Sans réponse dans le délai, les résultats deviennent définitifs et une taxation d'office est possible (art. 45 et 47).",
+   "Taxation d'office : le recours devant le tribunal de première instance doit être exercé dans les 60 jours (art. 55 CDPF, selon la recherche 2)."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "44",
+    "label": "CDPF art. 44"
+   }
+  ],
+  "echeance": "45 jours après la notification",
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 44 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée). Délais des art. 45, 47 et 55 non relus.",
+  "mots_cles": [
+   "reponse verification",
+   "controle fiscal",
+   "45 jours",
+   "notification",
+   "taxation d'office",
+   "article 44",
+   "verification approfondie"
+  ],
+  "mots_ar": [
+   "الفصل 44",
+   "نتائج المراجعة الجبائية",
+   "45 يوما",
+   "التوظيف الإجباري"
+  ]
+ },
+ {
+  "id": "ctrl-verification-delais",
+  "titre": "Délais de la vérification approfondie (CDPF art. 39 et 40)",
+  "impot": "CDPF",
+  "theme": "contrôle",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quels sont les délais de la vérification approfondie ?",
+  "reponse": "Avis préalable d'au moins 15 jours avant le début. Durée : 6 mois avec comptabilité conforme, 1 an sinon. Les interruptions sont limitées à 60 jours.",
+  "detail": [
+   "Prorogation possible de 180 jours pour obtenir des renseignements d'un État conventionné.",
+   "Vérification ponctuelle : délais de 30 et 60 jours selon le cas (art. 41 ter)."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "39",
+    "label": "CDPF art. 39"
+   },
+   {
+    "code": "CDPF",
+    "num": "40",
+    "label": "CDPF art. 40"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Source : recherche 1 (cabinet privé). Non relu dans le texte consolidé 2026.",
+  "mots_cles": [
+   "verification approfondie",
+   "avis de verification",
+   "duree du controle",
+   "controle fiscal",
+   "6 mois",
+   "1 an"
+  ],
+  "mots_ar": [
+   "المراجعة المعمقة",
+   "الفصل 39",
+   "الفصل 40"
+  ]
+ },
+ {
+  "id": "pen-81-spontane",
+  "titre": "Pénalité de retard spontané (CDPF art. 81)",
+  "impot": "CDPF",
+  "theme": "pénalité",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelle pénalité pour un impôt payé en retard sans intervention du contrôle ?",
+  "reponse": "1,25 % du montant de l'impôt par mois ou fraction de mois de retard, plus une pénalité fixe de 3 % si le retard dépasse 60 jours. Le total est plafonné au principal.",
+  "detail": [
+   "Le texte vise le paiement fait « de manière spontanée, sans intervention préalable des services de contrôle ».",
+   "Le plafond (pénalités cumulées au plus égales au principal de l'impôt) s'applique depuis le 1er janvier 2024.",
+   "Minimum de perception : 10 DT (art. 86), même si aucun impôt n'est dû.",
+   "Pour compter les mois, voir la fiche pen-calcul-mois (art. 87)."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "81",
+    "label": "CDPF art. 81"
+   },
+   {
+    "code": "CDPF",
+    "num": "86",
+    "label": "CDPF art. 86 (minimum)"
+   }
+  ],
+  "echeance": null,
+  "penalite": "1,25 % par mois ou fraction de mois + 3 % fixe (retard > 60 jours) ; plafond = principal ; minimum 10 DT.",
+  "exceptions": [
+   "Le texte ne précise pas, dans l'extrait lu, si les 60 jours se comptent jusqu'à la date de paiement ou jusqu'à la fin du mois : le calculateur signale les cas limites."
+  ],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2024-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 81 contrôlé sur le PDF CDPF (mise à jour janvier 2026) de jibaya.tn le 26/11/2026 (lecture assistée, texte arabe partiellement OCR, à relire). Taux de 0,75 % avant la LF 2023 (non encodé).",
+  "mots_cles": [
+   "penalite de retard",
+   "amende",
+   "majoration",
+   "retard de paiement",
+   "1,25",
+   "3 %",
+   "60 jours",
+   "article 81",
+   "sanction"
+  ],
+  "mots_ar": [
+   "خطية التأخير",
+   "خطية قارة",
+   "الفصل 81",
+   "مجلة الحقوق والإجراءات الجبائية"
+  ],
+  "calc": "penalites"
+ },
+ {
+  "id": "pen-81bis-papier",
+  "titre": "Amende pour dépôt papier alors que la télédéclaration est obligatoire (art. 81 bis)",
+  "impot": "CDPF",
+  "theme": "pénalité",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quelle amende si un contribuable tenu de télédéclarer dépose sur papier ?",
+  "reponse": "Une amende de 0,1 % de l'impôt dû, comprise entre 200 et 2 000 DT par déclaration.",
+  "detail": [
+   "Ce chiffrage vient d'une source privée (Iberis) relayée par la recherche 1 : à contrôler dans le CDPF avant usage.",
+   "L'article 81 bis est confirmé par la documentation officielle sur la télédéclaration."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "81 bis",
+    "label": "CDPF art. 81 bis"
+   }
+  ],
+  "echeance": null,
+  "penalite": "0,1 % de l'impôt dû, de 200 à 2 000 DT par déclaration.",
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "A_VERIFIER",
+  "note_verif": "Montants non relus dans le CDPF consolidé.",
+  "mots_cles": [
+   "81 bis",
+   "depot papier",
+   "teledeclaration obligatoire",
+   "amende teledeclaration"
+  ],
+  "mots_ar": [
+   "الفصل 81 مكرر",
+   "التصريح عن بعد"
+  ]
+ },
+ {
+  "id": "pen-82-controle",
+  "titre": "Pénalité de retard constaté après contrôle (CDPF art. 82)",
+  "impot": "CDPF",
+  "theme": "pénalité",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelle pénalité quand le retard est constaté après l'intervention du contrôle fiscal ?",
+  "reponse": "2,25 % par mois ou fraction de mois, plus une pénalité fixe de 10 %, portée à 20 % dans certains cas (notamment en cas de notification des résultats de vérification). Même plafond que l'article 81 : le principal.",
+  "detail": [
+   "Le taux de 20 % a vu son champ réduit à partir du 1er janvier 2024 (note de bas de page du Code).",
+   "Reconnaissance de dette suivie d'un paiement sous 30 jours : taux ramené à 1,25 % et pénalité fixe réduite de moitié (information de la recherche 1, à vérifier dans le texte).",
+   "Les retenues à la source opérées et non reversées, la TVA déclarée et non payée et la minoration du chiffre d'affaires d'au moins 30 % figurent parmi les cas sévères cités par la recherche 1."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "82",
+    "label": "CDPF art. 82"
+   }
+  ],
+  "echeance": null,
+  "penalite": "2,25 % par mois ou fraction + 10 % fixe (20 % dans certains cas) ; plafond = principal ; minimum 10 DT.",
+  "exceptions": [
+   "Cas à 20 % : lire le texte et la note de bas de page avant de conseiller un client."
+  ],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2024-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 82 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Liste exacte des cas à 20 % non relevée.",
+  "mots_cles": [
+   "penalite controle",
+   "verification fiscale",
+   "2,25",
+   "10 %",
+   "20 %",
+   "article 82",
+   "amende controle",
+   "reconnaissance de dette"
+  ],
+  "mots_ar": [
+   "خطية التأخير",
+   "المراجعة الجبائية",
+   "الفصل 82"
+  ],
+  "calc": "penalites"
+ },
+ {
+  "id": "pen-86-minimum",
+  "titre": "Minimum de perception des pénalités (CDPF art. 86)",
+  "impot": "CDPF",
+  "theme": "pénalité",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Existe-t-il un montant minimum pour les pénalités de retard ?",
+  "reponse": "Oui : 10 DT pour les pénalités des articles 81, 82 et 85, dus même lorsqu'aucun impôt n'est exigible.",
+  "detail": [
+   "Une ancienne rédaction prévoyait 5 DT. Le texte consolidé de janvier 2026 indique 10 DT.",
+   "Le calculateur de l'app applique d'abord le plafond au principal, puis le minimum."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "86",
+    "label": "CDPF art. 86"
+   }
+  ],
+  "echeance": null,
+  "penalite": "Minimum 10 DT.",
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Contradiction 5 / 10 DT levée par la lecture du CDPF janvier 2026 (lecture assistée, à relire). Date d'entrée en vigueur du minimum de 10 DT non relevée.",
+  "mots_cles": [
+   "minimum",
+   "10 dinars",
+   "article 86",
+   "montant minimum penalite",
+   "5 dinars"
+  ],
+  "mots_ar": [
+   "الفصل 86",
+   "المبلغ الأدنى لخطية التأخير"
+  ],
+  "calc": "penalites"
+ },
+ {
+  "detail": [
+   "Dettes mises en recouvrement avant le 1er janvier 2026 (ou après, suite à un contrôle ou une taxation d'office notifiés avant le 20 juin 2026 pour des déclarations échues avant le 31 octobre 2025, ou suite à un jugement) : abandon des pénalités de contrôle et de retard de recouvrement et des frais de poursuite, contre paiement du principal en une fois ou souscription d'un échéancier avec le premier terme payé avant le 30 juin 2026.",
+   "Pénalités administratives (dernier alinéa de l'art. 32 et art. 83 à 85 CDPF) mises en recouvrement avant le 20 juin 2026 : abandon de 50 % et des frais de poursuite, contre paiement des 50 % restants ou échéancier.",
+   "Déclarations omises ou rectificatives, y compris celles déposées après intervention du contrôle : abandon des pénalités des art. 81, 82 et 85, à condition de déposer avant fin septembre 2026 et de payer tout le principal au dépôt (ou lors de l'enregistrement).",
+   "Les règles de l'échéancier restent vivantes : voir la fiche pen-echeancier-art69.",
+   "L'UTICA propose de prolonger l'abandon jusqu'à fin 2028 : simple proposition, non adoptée."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "69",
+    "label": "LF 2026, art. 69"
+   }
+  ],
+  "echeance": "30 juin 2026 (dettes) ; 30 septembre 2026 (déclarations omises ou rectificatives)",
+  "penalite": null,
+  "exceptions": [
+   "Les dettes déjà couvertes par un échéancier d'une mesure antérieure étaient exclues."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": "2026-09-30",
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "amnistie",
+   "abandon des penalites",
+   "mesure transitoire",
+   "echeancier",
+   "lf 2026",
+   "reconciliation fiscale",
+   "article 69",
+   "30 juin 2026"
+  ],
+  "mots_ar": [
+   "التخلي عن الخطايا",
+   "تسوية الديون الجبائية",
+   "الفصل 69",
+   "روزنامة"
+  ],
+  "id": "pen-amnistie-lf2026",
+  "titre": "Abandon des pénalités de la LF 2026 (adhésion terminée)",
+  "impot": "CDPF",
+  "theme": "nouveauté",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Que prévoyait l'art. 69 LF 2026 pour les pénalités et dettes fiscales, et est-ce encore possible d'y adhérer ?",
+  "reponse": "Non, l'adhésion est terminée : 30 juin 2026 pour les dettes et pénalités déjà mises en recouvrement, fin septembre 2026 pour les déclarations omises ou rectificatives. L'art. 69 prévoyait l'abandon total des pénalités de contrôle, des pénalités de retard de recouvrement et des frais de poursuite, l'abandon de 50 % des pénalités administratives, et l'abandon des pénalités des art. 81, 82 et 85 du CDPF pour les déclarations échues avant le 31 octobre 2025 et déposées du 1er janvier au 30 septembre 2026 avec paiement du principal.",
+  "sources": [
+   "jort-lf2026",
+   "nc-amnistie-4-2026"
+  ],
+  "statut": "EXPIRE",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 69 relu dans le JORT n° 148 et recoupé avec la note générale n° 4/2026 le 27/11/2026 (lecture assistée, à relire). À conserver pour reconstituer des dossiers 2026 : ne jamais l'appliquer à une autre période."
+ },
+ {
+  "id": "pen-calcul-mois",
+  "titre": "Comment compter les mois de retard (CDPF art. 87)",
+  "impot": "CDPF",
+  "theme": "procédure",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Comment se calcule le nombre de mois de retard pour les pénalités ?",
+  "reponse": "Le retard court à partir du lendemain de l'échéance légale et jusqu'à la fin du mois du paiement (ou de la reconnaissance de dette, ou de la notification des résultats de vérification). Tout mois commencé compte pour un mois entier.",
+  "detail": [
+   "Exemple (note commune 13/2019, relayée par la recherche 1) : échéance le 28 novembre, paiement le 31 mars. Le retard commence le 29 novembre : novembre, décembre, janvier, février, mars, soit 5 mois.",
+   "Autre exemple, par application directe de l'art. 87 (non issu d'une note) : échéance le 28 novembre, paiement le 5 décembre. Novembre (du 29 au 30) et décembre comptent chacun pour un mois : 2 mois.",
+   "Les périodes de report, de suspension ou de prorogation des opérations de vérification, décidées à l'initiative de l'administration, sont exclues du calcul."
+  ],
+  "articles": [
+   {
+    "code": "CDPF",
+    "num": "87",
+    "label": "CDPF art. 87"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 87 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée, à relire). L'exemple chiffré de la note commune 13/2019 vient de la recherche 1 (non relu à la source).",
+  "mots_cles": [
+   "calcul mois de retard",
+   "fraction de mois",
+   "mois entame",
+   "article 87",
+   "debut du retard",
+   "decompte"
+  ],
+  "mots_ar": [
+   "الفصل 87",
+   "احتساب مدة التأخير",
+   "جزء من الشهر"
+  ],
+  "calc": "penalites"
+ },
+ {
+  "detail": [
+   "Le calendrier de paiement est fixé par arrêté du ministre des Finances du 30 décembre 2025, selon la catégorie du débiteur et le montant restant.",
+   "Sur demande motivée au receveur des finances, la durée peut être prolongée, sans dépasser 5 ans au total.",
+   "L'abandon ne donne lieu à aucune restitution ni révision de l'écriture comptable des sommes déjà payées, sauf jugement définitif.",
+   "Le contribuable garde ses droits de recours et de restitution des impôts payés en trop."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "69 I (5) et (6)",
+    "label": "LF 2026, art. 69 I §§ 3 à 8"
+   }
+  ],
+  "echeance": null,
+  "penalite": "1,25 % par mois ou fraction de mois sur chaque terme impayé",
+  "exceptions": [
+   "Pour les dossiers antérieurs à 2026 : ne pas confondre avec des dispositifs plus anciens."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "echeancier",
+   "calendrier de paiement",
+   "1,25 %",
+   "120 jours",
+   "5 ans",
+   "poursuites",
+   "lf 2026",
+   "article 69"
+  ],
+  "mots_ar": [
+   "روزنامة الدفع",
+   "خطية تأخير",
+   "الفصل 69",
+   "120 يوما"
+  ],
+  "id": "pen-echeancier-art69",
+  "titre": "Échéancier de l'art. 69 LF 2026 : règles en cours",
+  "impot": "CDPF",
+  "theme": "procédure",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelles règles s'appliquent à un contribuable qui a souscrit un échéancier au titre de l'art. 69 LF 2026 ?",
+  "reponse": "L'échéancier court jusqu'à 5 ans, en termes trimestriels. Tant que les termes sont payés à l'échéance, les poursuites sont suspendues. Un terme non payé entraîne une pénalité de 1,25 % par mois ou fraction de mois de retard, et la reprise des poursuites. L'avantage de l'abandon est perdu 120 jours après la dernière échéance du calendrier si des sommes restent impayées.",
+  "sources": [
+   "jort-lf2026",
+   "nc-amnistie-4-2026"
+  ],
+  "statut": "TRANSITOIRE",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 69 I §§ 3 à 8 relus dans le JORT n° 148 le 27/11/2026 (lecture assistée, à relire). L'arrêté du 30/12/2025 n'a pas été lu."
+ },
+ {
+  "id": "cnss-affiliation",
+  "titre": "CNSS : immatriculation d'un salarié",
+  "impot": "CNSS",
+  "theme": "obligation",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Dans quel délai immatriculer un salarié à la CNSS ?",
+  "reponse": "À vérifier : la documentation CNSS citée par la recherche 2 indique un mois ; une source privée de la recherche 1 donnait 15 jours. Retenir un mois à titre provisoire et confirmer sur cnss.tn.",
+  "detail": [
+   "Distinguer l'affiliation de l'employeur et l'immatriculation de chaque salarié."
+  ],
+  "articles": [],
+  "echeance": "Un mois (à confirmer)",
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "cnss"
+  ],
+  "statut": "A_VERIFIER",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "A_VERIFIER",
+  "note_verif": "Contradiction 15 jours / 1 mois entre les deux recherches. Article de la loi 60-30 à relever.",
+  "mots_cles": [
+   "cnss",
+   "immatriculation",
+   "affiliation",
+   "embauche",
+   "nouveau salarie",
+   "delai"
+  ],
+  "mots_ar": [
+   "الانخراط",
+   "الضمان الاجتماعي",
+   "التسجيل"
+  ]
+ },
+ {
+  "id": "cnss-cotisations",
+  "titre": "CNSS : taux de cotisation du régime non agricole",
+  "impot": "CNSS",
+  "theme": "taux",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Quel est le taux de cotisation CNSS (régime non agricole) ?",
+  "reponse": "25,75 % au total : environ 16,57 % à la charge de l'employeur et 9,18 % à la charge du salarié, hors cotisation accidents du travail et maladies professionnelles (exclusivement patronale, taux variable selon l'activité).",
+  "detail": [
+   "La CNSS n'est pas un impôt : c'est une obligation sociale, avec ses propres déclarations, taux, sanctions et portails.",
+   "L'assiette comprend en principe les salaires, indemnités et avantages entrant dans l'assiette sociale, sous réserve des exclusions réglementaires."
+  ],
+  "articles": [
+   {
+    "code": "CNSS",
+    "num": "",
+    "label": "Loi n° 60-30 du 14/12/1960 (article à préciser)"
+   }
+  ],
+  "echeance": "Déclaration et paiement trimestriels (fiche cnss-echeances)",
+  "penalite": "Voir fiche cnss-penalites.",
+  "exceptions": [
+   "Régime agricole : régime distinct."
+  ],
+  "sources": [
+   "cnss"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Taux relevés par la recherche 2 sur la documentation CNSS. Non relus sur cnss.tn.",
+  "mots_cles": [
+   "cnss",
+   "cotisation",
+   "25,75",
+   "16,57",
+   "9,18",
+   "securite sociale",
+   "charges patronales",
+   "accident du travail"
+  ],
+  "mots_ar": [
+   "الصندوق الوطني للضمان الاجتماعي",
+   "الاشتراكات",
+   "الضمان الاجتماعي"
+  ]
+ },
+ {
+  "id": "cnss-echeances",
+  "titre": "CNSS : déclaration et paiement trimestriels",
+  "impot": "CNSS",
+  "theme": "échéance",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Quelle est l'échéance de déclaration et de paiement CNSS ?",
+  "reponse": "Chaque trimestre, au plus tard le 15 du mois suivant la fin du trimestre (15 janvier, avril, juillet, octobre). Échéances particulières : le 20 pour certaines entreprises du BTP à chantiers dispersés, le 25 pour les entreprises totalement exportatrices.",
+  "detail": [
+   "Une page CNSS propre à un régime particulier mentionne la fin du mois suivant le trimestre : vérifier le régime du client.",
+   "La CNSS met à disposition un service de télédéclaration et publie les imprimés de déclaration de salaires (régimes agricole et non agricole)."
+  ],
+  "articles": [
+   {
+    "code": "CNSS",
+    "num": "46",
+    "label": "Loi n° 60-30, art. 46 (selon la recherche 1)"
+   }
+  ],
+  "echeance": "15 du mois suivant le trimestre (20 BTP, 25 totalement exportatrices)",
+  "penalite": "Voir fiche cnss-penalites.",
+  "exceptions": [
+   "Régimes particuliers : confirmer sur cnss.tn."
+  ],
+  "sources": [
+   "cnss"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Recoupement des deux recherches ; exceptions de régime à clarifier.",
+  "mots_cles": [
+   "cnss",
+   "declaration trimestrielle",
+   "15 janvier",
+   "15 avril",
+   "15 juillet",
+   "15 octobre",
+   "salaires",
+   "trimestre"
+  ],
+  "mots_ar": [
+   "التصريح الثلاثي",
+   "الضمان الاجتماعي",
+   "15"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "cnss-penalites",
+  "titre": "CNSS : majorations de retard",
+  "impot": "CNSS",
+  "theme": "pénalité",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Quelles majorations pour un retard de cotisations CNSS ?",
+  "reponse": "1 % par mois ou fraction de mois pour des cotisations déclarées mais non payées. En cas de non-déclaration des salaires, une majoration supplémentaire de 0,5 % par mois s'ajoute, soit 1,5 % au total.",
+  "detail": [
+   "Les majorations CNSS sont distinctes des pénalités fiscales du CDPF.",
+   "Source : loi n° 60-30 modifiée en 2007, selon la recherche 1."
+  ],
+  "articles": [
+   {
+    "code": "CNSS",
+    "num": "",
+    "label": "Loi n° 60-30 modifiée (article à préciser)"
+   }
+  ],
+  "echeance": null,
+  "penalite": "1 % par mois ou fraction ; 1,5 % si salaires non déclarés.",
+  "exceptions": [],
+  "sources": [
+   "cnss"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "La recherche 2 mentionne 1 % + une majoration supplémentaire sans la chiffrer. À confirmer sur cnss.tn.",
+  "mots_cles": [
+   "cnss",
+   "majoration",
+   "penalite cnss",
+   "retard cotisations",
+   "1 %",
+   "0,5 %"
+  ],
+  "mots_ar": [
+   "الضمان الاجتماعي",
+   "خطية التأخير",
+   "1 %"
+  ]
+ },
+ {
+  "id": "decl-existence-cessation",
+  "titre": "Déclaration d'existence (« patente ») et cessation d'activité",
+  "impot": "DECLARATIONS",
+  "theme": "obligation",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelles sont les obligations pour ouvrir ou fermer un identifiant fiscal (patente, carte d'identification fiscale) ?",
+  "reponse": "La déclaration d'existence se dépose avant le commencement de l'activité. En cas de cessation ou de cession définitive, la déclaration se dépose dans les 15 jours, avec restitution de la carte d'identification fiscale.",
+  "detail": [
+   "Dans le langage courant, « patente » désigne l'existence fiscale ou la carte d'identification fiscale.",
+   "Les retenues à la source non encore reversées doivent être régularisées lors de la cessation.",
+   "Depuis 2026, un arrêté du 12 février 2026 encadre la déclaration d'existence à distance des sociétés (identité numérique ou certificat électronique ; professionnels habilités).",
+   "La déclaration des personnes morales est accompagnée des actes constitutifs et, selon l'activité, des autorisations ou agréments."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "56",
+    "label": "Code IRPP/IS art. 56 (existence)"
+   },
+   {
+    "code": "IRPP-IS",
+    "num": "58",
+    "label": "Code IRPP/IS art. 58 (cessation)"
+   }
+  ],
+  "echeance": "Avant le début d'activité ; 15 jours après la cessation",
+  "penalite": "Défaut de déclaration d'existence : amende de 1 000 à 50 000 DT (CDPF, article à préciser).",
+  "exceptions": [
+   "Les associations sont aussi visées, quel que soit leur régime d'imposition."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "cdpf-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Source : recherche 2 (articles 56 et 58 cités). Article du CDPF pour l'amende à relever. La recherche 1 n'avait pas vérifié le délai.",
+  "mots_cles": [
+   "patente",
+   "carte d'identification fiscale",
+   "carte fiscale",
+   "matricule fiscal",
+   "declaration d'existence",
+   "identifiant fiscal",
+   "cessation",
+   "fermeture",
+   "debut activite"
+  ],
+  "mots_ar": [
+   "التصريح بالوجود",
+   "المعرف الجبائي",
+   "بطاقة التعريف الجبائية",
+   "غلق النشاط",
+   "بداية النشاط"
+  ]
+ },
+ {
+  "id": "ech-mensuelle-pf",
+  "titre": "Déclaration mensuelle des personnes physiques",
+  "impot": "DECLARATIONS",
+  "theme": "échéance",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "Quand une personne physique dépose-t-elle sa déclaration mensuelle (TVA, retenues, TCL, TFP, FOPROLOS, timbre) ?",
+  "reponse": "Au plus tard le 15 du mois suivant la période. Si le 15 est un jour non ouvrable, la DGI reporte l'échéance au premier jour ouvrable suivant.",
+  "detail": [
+   "La déclaration mensuelle regroupe, selon le cas, la TVA, les retenues à la source, la TCL, la TFP, le FOPROLOS, le droit de timbre et le droit de consommation.",
+   "Exemple publié par la DGI : en novembre 2026, le 15 tombait un dimanche et l'échéance des personnes physiques est passée au lundi 16.",
+   "Le 15 avril 2026, la DGI a aussi fixé la déclaration trimestrielle des contribuables en régime forfaitaire."
+  ],
+  "articles": [],
+  "echeance": "15 du mois suivant (report au jour ouvrable suivant selon la pratique DGI)",
+  "penalite": "Retard : CDPF art. 81 (fiche pen-81-spontane).",
+  "exceptions": [
+   "Régime forfaitaire : périodicité trimestrielle ou semestrielle pour certaines taxes et retenues. La périodicité dépend du contribuable, pas de l'impôt."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "code-tva-2026",
+   "form-mensuelle-2026",
+   "dgi-avril-2026",
+   "dgi-nov-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Date confirmée par les calendriers DGI relayés par la presse. Article exact à reporter depuis le Code TVA et le Code IRPP/IS.",
+  "mots_cles": [
+   "declaration mensuelle",
+   "15 du mois",
+   "echeance mensuelle",
+   "personne physique",
+   "tva mensuelle"
+  ],
+  "mots_ar": [
+   "التصريح الشهري",
+   "الأداءات",
+   "الأشخاص الطبيعيين"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "ech-mensuelle-pm-papier",
+  "titre": "Déclaration mensuelle des personnes morales non télédéclarantes",
+  "impot": "DECLARATIONS",
+  "theme": "échéance",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quelle est l'échéance mensuelle d'une société qui n'est pas soumise à la télédéclaration ?",
+  "reponse": "Le 28 du mois suivant, avec report au premier jour ouvrable suivant si le 28 tombe un week-end ou un jour férié.",
+  "detail": [
+   "Exemple publié par la DGI : en novembre 2026, le 28 tombait un samedi, l'échéance est passée au lundi 30.",
+   "Une société qui doit télédéclarer et dépose sur papier s'expose à l'amende de l'article 81 bis."
+  ],
+  "articles": [],
+  "echeance": "28 du mois suivant",
+  "penalite": "Retard : CDPF art. 81.",
+  "exceptions": [
+   "Régimes forfaitaires : périodicité propre au contribuable."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "code-tva-2026",
+   "dgi-nov-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Article exact à reporter depuis le Code TVA et le Code IRPP/IS.",
+  "mots_cles": [
+   "28 du mois",
+   "declaration mensuelle",
+   "personne morale",
+   "papier",
+   "societe"
+  ],
+  "mots_ar": [
+   "التصريح الشهري",
+   "28"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "ech-mensuelle-pm-tele",
+  "titre": "Déclaration mensuelle des personnes morales télédéclarantes",
+  "impot": "DECLARATIONS",
+  "theme": "échéance",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quelle est l'échéance mensuelle d'une société soumise ou adhérente à la télédéclaration et au télépaiement ?",
+  "reponse": "Le 20 du mois suivant, avec report au premier jour ouvrable si le 20 tombe un jour non ouvrable.",
+  "detail": [
+   "Le délai a été ramené du 28 au 20 pour les personnes morales adhérant à la télédéclaration et au télépaiement, à partir des déclarations dues en janvier 2024.",
+   "Le calendrier DGI d'avril 2026 retient le 20 avril pour ces sociétés."
+  ],
+  "articles": [
+   {
+    "code": "LF2024",
+    "num": "69",
+    "label": "LF 2024 (loi n° 2023-13), art. 69"
+   }
+  ],
+  "echeance": "20 du mois suivant",
+  "penalite": "Retard : CDPF art. 81. Dépôt papier alors que la télédéclaration est obligatoire : art. 81 bis (fiche pen-81bis-papier).",
+  "exceptions": [
+   "Les sociétés qui ne sont pas tenues à la télédéclaration restent au 28 (fiche ech-mensuelle-pm-papier)."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "dgi-avril-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2024-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Article de la LF 2024 cité par la recherche 1 : à contrôler dans le texte. Confirmé par le calendrier DGI d'avril 2026 (presse).",
+  "mots_cles": [
+   "teledeclaration",
+   "telepaiement",
+   "20 du mois",
+   "personne morale",
+   "societe"
+  ],
+  "mots_ar": [
+   "التصريح عن بعد",
+   "الدفع عن بعد",
+   "الشركات"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "ech-report-non-ouvrable",
+  "titre": "Report des échéances tombant un jour non ouvrable",
+  "impot": "DECLARATIONS",
+  "theme": "échéance",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Que se passe-t-il quand une échéance tombe un samedi, un dimanche ou un jour férié ?",
+  "reponse": "La DGI publie chaque mois un calendrier qui reporte l'échéance au premier jour ouvrable suivant, sans pénalité. Aucun article du CDPF fondant ce report n'a été identifié : c'est une pratique administrative.",
+  "detail": [
+   "Exemples DGI : le 25 avril 2026 (samedi), échéance IRPP des commerçants reportée au lundi 27 avril. En novembre 2026 : 15 (dimanche) vers lundi 16, 28 (samedi) vers lundi 30, 20 (vendredi) inchangé.",
+   "Les communiqués parlent tantôt de « dimanche ou jour férié », tantôt de « repos hebdomadaire ». Le calculateur de l'app traite le samedi et le dimanche comme non ouvrables.",
+   "Les fêtes religieuses dépendent de l'observation de la lune : leurs dates dans l'app sont prévisionnelles."
+  ],
+  "articles": [],
+  "echeance": "Premier jour ouvrable suivant (pratique DGI)",
+  "penalite": null,
+  "exceptions": [
+   "Générer l'échéance théorique à partir du Code, puis la confronter chaque mois au calendrier DGI publié."
+  ],
+  "sources": [
+   "dgi-avril-2026",
+   "dgi-nov-2026"
+  ],
+  "statut": "DOCTRINE",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "A_VERIFIER",
+  "note_verif": "Aucun article de base légale identifié dans les deux recherches. À afficher comme « selon la pratique de la DGI ».",
+  "mots_cles": [
+   "report echeance",
+   "jour ferie",
+   "week-end",
+   "samedi",
+   "dimanche",
+   "jour ouvrable"
+  ],
+  "mots_ar": [
+   "يوم عطلة",
+   "تمديد الأجل",
+   "آخر أجل"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "foprolos-taux",
+  "titre": "FOPROLOS : fonds de promotion du logement pour les salariés",
+  "impot": "FOPROLOS",
+  "theme": "taux",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Quel est le taux du FOPROLOS ?",
+  "reponse": "1 % de la masse salariale brute, à la charge des employeurs publics ou privés exerçant en Tunisie, à l'exception notamment des exploitants agricoles privés.",
+  "detail": [
+   "Il suit le cycle déclaratif mensuel de l'employeur."
+  ],
+  "articles": [
+   {
+    "code": "Recueil",
+    "num": "",
+    "label": "Recueil des textes non incorporés (article à préciser)"
+   }
+  ],
+  "echeance": "Déclaration mensuelle",
+  "penalite": "Retard : CDPF art. 81.",
+  "exceptions": [],
+  "sources": [
+   "recueil-non-incorpores"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Taux donné par la recherche 2 uniquement.",
+  "mots_cles": [
+   "foprolos",
+   "logement salaries",
+   "fonds logement",
+   "1 %",
+   "masse salariale"
+  ],
+  "mots_ar": [
+   "صندوق النهوض بالمسكن لفائدة الأجراء",
+   "فبرولوس"
+  ]
+ },
+ {
+  "id": "ech-irpp-annuelle",
+  "titre": "Déclaration annuelle de l'IRPP : dates par catégorie de revenus",
+  "impot": "IRPP",
+  "theme": "échéance",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "À quelle date une personne physique doit-elle déposer sa déclaration annuelle d'IRPP ?",
+  "reponse": "La date dépend de la nature des revenus : 25 février, 25 avril, 25 mai, 25 juillet, 25 août ou 5 décembre. Un exercice clos à une autre date que le 31 décembre : 25e jour du 3e mois suivant la clôture.",
+  "detail": [
+   "25 février : capitaux mobiliers, valeurs mobilières, revenus fonciers ou de source étrangère (hors salaires et pensions).",
+   "25 avril : commerçants. 25 mai : prestataires de services, industriels, professions non commerciales, plusieurs activités ou plusieurs catégories de revenus.",
+   "25 juillet : artisans. 25 août : agriculture et pêche. 5 décembre : salariés, pensionnés et bénéficiaires de rentes viagères.",
+   "Le cumul de catégories se règle par les rattachements prévus à l'art. 60 : par exemple un artisan qui perçoit aussi des revenus de capitaux suit le 25 juillet.",
+   "La déclaration reste obligatoire même en cas d'exonération totale au titre d'un avantage fiscal."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "60",
+    "label": "Code IRPP/IS art. 60 I-1"
+   }
+  ],
+  "echeance": "25/02, 25/04, 25/05, 25/07, 25/08 ou 05/12 selon la catégorie",
+  "penalite": "Retard : CDPF art. 81 et suivants.",
+  "exceptions": [
+   "Décès, départ définitif : règles spéciales de l'art. 60 (délai pouvant atteindre 6 mois en cas de décès, selon la recherche 2)."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "dgi-avril-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Dates de l'art. 60 contrôlées sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+  "mots_cles": [
+   "declaration irpp",
+   "impot sur le revenu",
+   "25 avril",
+   "25 mai",
+   "artisan",
+   "salarie",
+   "commercant",
+   "bnc",
+   "5 decembre"
+  ],
+  "mots_ar": [
+   "الضريبة على دخل الأشخاص الطبيعيين",
+   "التصريح السنوي",
+   "الأجراء"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "irpp-bareme",
+  "titre": "Barème de l'IRPP (revenus 2025 et suivants)",
+  "impot": "IRPP",
+  "theme": "taux",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "Quel est le barème de l'IRPP ?",
+  "reponse": "Barème progressif de 0 % à 40 % : 0 % jusqu'à 5 000 DT, 15 % de 5 000 à 10 000, 25 % jusqu'à 20 000, 30 % jusqu'à 30 000, 33 % jusqu'à 40 000, 36 % jusqu'à 50 000, 38 % jusqu'à 70 000 et 40 % au-delà.",
+  "detail": [
+   "Barème applicable aux revenus réalisés à partir du 1er janvier 2025 (article modifié par la LF 2024-48 du 9 décembre 2024).",
+   "Certaines pages pédagogiques du ministère affichent encore l'ancien barème : la hiérarchie des sources donne la priorité au Code consolidé.",
+   "Le barème est un taux marginal par tranche : le texte donne aussi un taux effectif à la limite haute de chaque tranche."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "44",
+    "label": "Code IRPP/IS art. 44 I"
+   }
+  ],
+  "echeance": "Déclaration annuelle : voir la fiche ech-irpp-annuelle",
+  "penalite": null,
+  "exceptions": [
+   "Déductions et abattements (situation de famille, frais professionnels) : non traités dans cette fiche."
+  ],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2025-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Tranches contrôlées sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Date d'application 2025 issue de la recherche 2 et de la date de la LF modificative.",
+  "mots_cles": [
+   "bareme irpp",
+   "tranches",
+   "impot sur le revenu",
+   "40 %",
+   "taux marginal",
+   "35 %",
+   "ancien bareme"
+  ],
+  "mots_ar": [
+   "جدول الضريبة على الدخل",
+   "الشرائح",
+   "40 %"
+  ]
+ },
+ {
+  "id": "irpp-bareme-ancien",
+  "titre": "Ancien barème de l'IRPP (revenus jusqu'en 2024) — historique",
+  "impot": "IRPP",
+  "theme": "taux",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "Quel était l'ancien barème de l'IRPP, pour recalculer un exercice passé ?",
+  "reponse": "Jusqu'aux revenus 2024, le taux marginal maximal était de 35 % au-delà de 50 000 DT. Les tranches intermédiaires ne sont pas reprises ici : ne pas utiliser cette fiche pour un calcul avant d'avoir relevé le barème dans le Code antérieur.",
+  "detail": [
+   "Fiche conservée pour l'historique : règle abrogée, jamais à présenter comme actuelle.",
+   "Source : guide de l'investisseur (page ancienne) citée par la recherche 1."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "44",
+    "label": "Code IRPP/IS art. 44 (rédaction antérieure)"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "ABROGE",
+  "valid_from": null,
+  "valid_to": "2024-12-31",
+  "verifie_le": "2026-11-26",
+  "confiance": "A_VERIFIER",
+  "note_verif": "Barème complet à relever dans l'édition 2024 du Code IRPP/IS.",
+  "mots_cles": [
+   "ancien bareme",
+   "35 %",
+   "historique",
+   "revenus 2024",
+   "abroge"
+  ],
+  "mots_ar": [
+   "الجدول القديم",
+   "35 %"
+  ]
+ },
+ {
+  "id": "irpp-forfait-optionnel-2026",
+  "titre": "Forfait optionnel 2026 (LF 2026, art. 91)",
+  "impot": "IRPP",
+  "theme": "nouveauté",
+  "contribuables": [
+   "PF"
+  ],
+  "question": "Qui peut bénéficier du nouveau forfait optionnel de la LF 2026 ?",
+  "reponse": "Certaines personnes physiques dont le chiffre d'affaires annuel ne dépasse pas 100 000 DT : impôt forfaitaire de 4 000 DT jusqu'à 50 000 DT de chiffre d'affaires et 5 000 DT de 50 001 à 100 000 DT, réduit de moitié en zone rurale. Le critère du chiffre d'affaires ne suffit pas.",
+  "detail": [
+   "Exclusions : importation, commerce de gros, activité BNC, courtage, classement au réel à la suite d'une vérification fiscale.",
+   "Certaines activités auparavant déclassées vers le réel (cafés, mécanique, tôlerie et peinture automobile, électricité automobile, viandes rouges, pâtisserie et glaces) sont expressément réintégrées sous conditions.",
+   "Ne pas confondre avec le régime forfaitaire de l'art. 44 ter, toujours en vigueur."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "91",
+    "label": "LF 2026, art. 91"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [
+   "Contrôler toutes les exclusions avant de conseiller le forfait."
+  ],
+  "sources": [
+   "jort-lf2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Source : recherche 2. Texte de la LF 2026 (arabe) non relu.",
+  "mots_cles": [
+   "forfait",
+   "forfaitaire",
+   "regime forfaitaire",
+   "forfait optionnel",
+   "100 000",
+   "4 000",
+   "5 000",
+   "lf 2026",
+   "petit commerce"
+  ],
+  "mots_ar": [
+   "النظام التقديري",
+   "قانون المالية 2026",
+   "100 ألف دينار"
+  ]
+ },
+ {
+  "detail": [
+   "Payée dans les mêmes délais et selon les mêmes modalités que l'IS ; non déductible de l'assiette de l'IS ; contrôle et contentieux comme en matière d'IS.",
+   "Elle alimente le compte de diversification des sources de la sécurité sociale (art. 20 LF 2026, qui complète l'art. 12 de la loi de finances 2022).",
+   "Même article : les sociétés de location de voitures retiennent 2 DT par jour et par voiture, versés chaque mois comme la TVA."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "20 §7",
+    "label": "LF 2026, art. 20 §7"
+   }
+  ],
+  "echeance": "Mêmes échéances que l'IS",
+  "penalite": null,
+  "exceptions": [
+   "Cumulable avec la CSS (fiche css-lf2026) : ce sont deux contributions distinctes."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "contribution 4 %",
+   "banques",
+   "assurances",
+   "telecoms",
+   "concessionnaires",
+   "10 000 dinars",
+   "location de voitures",
+   "lf 2026"
+  ],
+  "mots_ar": [
+   "مساهمة 4 %",
+   "البنوك",
+   "وكلاء بيع السيارات",
+   "الفصل 20"
+  ],
+  "id": "contribution-4pct-lf2026",
+  "titre": "Contribution de 4 % des banques, assurances, télécoms et concessionnaires (2026)",
+  "impot": "IS",
+  "theme": "taux",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Qui doit la contribution de 4 % des bénéfices créée par la LF 2026 ?",
+  "reponse": "À partir du 1er janvier 2026, les banques et établissements financiers, les assureurs et réassureurs (y compris takaful), les opérateurs de réseaux de télécommunications et les concessionnaires de vente de voitures paient une contribution de 4 % des bénéfices retenus pour l'IS, avec un minimum de 10 000 DT, pour les bénéfices dont le délai de déclaration tombe à partir de 2026.",
+  "sources": [
+   "jort-lf2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 20 §7 relu dans le JORT n° 148 le 27/11/2026 (lecture assistée, à relire). Le texte ne fixe pas de date de fin ; il ne faut pas en déduire qu'elle est permanente sans relire la loi."
+ },
+ {
+  "detail": [
+   "Personnes physiques non salariées : revenus dont le délai de déclaration tombe de 2023 à 2026. Salariés et pensionnés : salaires et pensions payés du 1er janvier 2023 au 31 décembre 2026, par retenue à la source ou déclaration annuelle.",
+   "Sociétés : bénéfices dont le délai de déclaration tombe de 2023 à 2026. La majoration vise toutes les sociétés à l'IS, y compris celles à 20 % grâce à la cotation en bourse.",
+   "Exonération des personnes physiques qui ne perçoivent que des salaires, pensions ou rentes viagères et dont le revenu annuel net ne dépasse pas 5 000 DT après les déductions pour situation et charges de famille.",
+   "Retenue non opérée ou insuffisante : pénalité égale aux montants non retenus, doublée en cas de récidive dans les 2 ans (art. 83 CDPF)."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "87",
+    "label": "LF 2026, art. 87"
+   },
+   {
+    "code": "LF2018",
+    "num": "53",
+    "label": "LF 2018, art. 53 (CSS d'origine)"
+   }
+  ],
+  "echeance": "Mêmes délais et modalités que l'IRPP, l'IS et la retenue sur salaires",
+  "penalite": "Retenue non opérée : pénalité égale aux sommes non retenues (art. 83 CDPF)",
+  "exceptions": [
+   "La CSS n'est pas déductible de la base de l'IRPP ou de l'IS, et l'excédent versé n'est pas restituable (NC 1/2026).",
+   "Sociétés totalement exonérées d'IS ou à déduction totale : 400 DT pendant la période d'exonération (régime d'origine, inchangé selon la note)."
+  ],
+  "valid_from": "2023-01-01",
+  "valid_to": "2026-12-31",
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "css",
+   "contribution sociale de solidarite",
+   "0,5",
+   "4 %",
+   "3 %",
+   "500 dinars",
+   "400 dinars",
+   "200 dinars",
+   "lf 2026",
+   "article 87"
+  ],
+  "mots_ar": [
+   "المساهمة الاجتماعية التضامنية",
+   "الفصل 87",
+   "مذكرة عامة عدد 1"
+  ],
+  "id": "css-lf2026",
+  "titre": "Contribution sociale de solidarité (CSS) 2026",
+  "impot": "IS",
+  "theme": "taux",
+  "contribuables": [
+   "PM",
+   "PF"
+  ],
+  "question": "Quelle contribution sociale de solidarité (CSS) s'ajoute à l'IRPP et à l'IS en 2026 ?",
+  "reponse": "La CSS exceptionnelle est reconduite pour 2026 (art. 87 LF 2026). Personnes physiques : 0,5 % du revenu retenu pour le barème (au lieu de 1 %). Sociétés : 4 % du bénéfice retenu pour l'IS (minimum 500 DT) si l'IS est à 40 % ou 35 % ; 3 % pour les autres (minimum 400 DT à 20 %, 200 DT à 10 %).",
+  "sources": [
+   "jort-lf2026",
+   "nc-css-1-2026",
+   "jort-lf2025"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 87 relu dans le JORT n° 148 (renvoi à l'art. 53 LF 2018) et taux relus dans la note générale n° 1/2026 le 27/11/2026 (lecture assistée, à relire). Valable pour 2026 : une reconduction en 2027 doit être vérifiée dans la LF 2027."
+ },
+ {
+  "detail": [
+   "La note générale n° 8/2026 commente cet article.",
+   "Les plafonds de déduction éventuels et les autres conditions de l'art. 39 sont à relire dans le Code avant usage."
+  ],
+  "articles": [
+   {
+    "code": "LF2026",
+    "num": "38",
+    "label": "LF 2026, art. 38"
+   },
+   {
+    "code": "IRPP-IS",
+    "num": "39 I n° 6",
+    "label": "Code IRPP/IS art. 39 I n° 6"
+   }
+  ],
+  "echeance": null,
+  "penalite": null,
+  "exceptions": [
+   "Sans la liste détaillée et la preuve de paiement jointes à la déclaration, la déduction peut être refusée."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "dons",
+   "don",
+   "deduction",
+   "association",
+   "mecenat",
+   "lf 2026",
+   "article 38",
+   "societe communautaire",
+   "sport"
+  ],
+  "mots_ar": [
+   "الهبات",
+   "الطرح",
+   "الجمعيات",
+   "الفصل 38"
+  ],
+  "id": "don-deduction-lf2026",
+  "titre": "Dons déductibles : liste élargie (LF 2026)",
+  "impot": "IS",
+  "theme": "obligation",
+  "contribuables": [
+   "PF",
+   "PM"
+  ],
+  "question": "Quels dons sont déductibles depuis la LF 2026 et à quelle condition ?",
+  "reponse": "Les dons en argent faits à l'État, aux collectivités locales, aux établissements publics, aux sociétés communautaires, à l'Union tunisienne de solidarité sociale et à certaines associations (enfance, personnes âgées, famille, personnes sans soutien, handicap, culture, petites associations sportives dont les revenus déclarés ne dépassent pas 500 000 DT) sont déductibles (art. 39 I n° 6 du Code IRPP/IS, ajouté par l'art. 38 LF 2026). Il faut joindre à la déclaration annuelle la liste détaillée des bénéficiaires, les montants et la preuve du paiement.",
+  "sources": [
+   "jort-lf2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 38 relu dans le JORT n° 148 le 27/11/2026 (lecture assistée, à relire). Note générale n° 8/2026 non lue."
+ },
+ {
+  "id": "ech-acomptes",
+  "titre": "Acomptes provisionnels (IS et IRPP)",
+  "impot": "IS",
+  "theme": "échéance",
+  "contribuables": [
+   "PM",
+   "PF"
+  ],
+  "question": "Combien d'acomptes provisionnels, de quel montant et à quelles dates ?",
+  "reponse": "Trois acomptes de 30 % chacun de l'impôt de l'année précédente, à partir de la 2e année d'activité. Ils sont payés pendant les 28 premiers jours (sociétés) ou les 25 premiers jours (personnes physiques) du 6e, 9e et 12e mois suivant la clôture.",
+  "detail": [
+   "Pour une clôture au 31 décembre : sociétés les 28 juin, 28 septembre et 28 décembre ; personnes physiques les 25 juin, 25 septembre et 25 décembre.",
+   "Certains sites privés indiquent le 25 pour les sociétés : c'est faux, le délai de 25 jours ne vaut que pour les personnes physiques.",
+   "Assujettis : sociétés passibles de l'IS et personnes physiques exerçant une activité commerciale ou une profession non commerciale."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "51",
+    "label": "Code IRPP/IS art. 51"
+   }
+  ],
+  "echeance": "28 (PM) ou 25 (PF) des 6e, 9e et 12e mois suivant la clôture",
+  "penalite": "Retard de paiement : CDPF art. 81.",
+  "exceptions": [
+   "Exclus : exploitants de l'agriculture et de la pêche, entreprises au régime forfaitaire (art. 44 bis).",
+   "Les artisans personnes physiques sont exonérés du premier acompte. Aucune exonération équivalente pour les personnes morales."
+  ],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 51 contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Cas des sociétés télédéclarantes : à vérifier.",
+  "mots_cles": [
+   "acompte",
+   "acomptes provisionnels",
+   "avance",
+   "30 %",
+   "28 juin",
+   "provisionnel",
+   "deuxieme annee"
+  ],
+  "mots_ar": [
+   "القسط الاحتياطي",
+   "الأقساط الاحتياطية"
+  ],
+  "calc": "acomptes"
+ },
+ {
+  "id": "ech-is-annuelle",
+  "titre": "Déclaration annuelle de l'IS",
+  "impot": "IS",
+  "theme": "échéance",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quand une société dépose-t-elle sa déclaration annuelle d'IS ?",
+  "reponse": "Le 25 mars pour un exercice clos le 31 décembre. Sinon, le 25e jour du 3e mois suivant la clôture.",
+  "detail": [
+   "Le même délai s'applique à la retenue de l'article 52 I c bis (revenus distribués).",
+   "Sociétés soumises à l'audit légal : si elles déposent avant l'approbation des comptes, la déclaration est provisoire. Elle peut être modifiée dans les 15 jours de l'approbation ou de la certification, et au plus tard le 25e jour du 3e mois suivant l'échéance ci-dessus (25 juin pour une clôture au 31 décembre).",
+   "Le 25 juin n'est pas le délai de dépôt de l'IS des sociétés auditées : c'est la limite pour modifier une déclaration provisoire."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "60",
+    "label": "Code IRPP/IS art. 60 I-2"
+   }
+  ],
+  "echeance": "25 mars (clôture 31/12) ; sinon 25e jour du 3e mois après la clôture",
+  "penalite": "Retard de dépôt ou de paiement : CDPF art. 81 et suivants.",
+  "exceptions": [
+   "Entreprises totalement exportatrices : un dépôt possible jusqu'au 30 juin est évoqué par une source privée, non confirmé dans le Code. Ne pas appliquer sans vérification."
+  ],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Extrait de l'art. 60 contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+  "mots_cles": [
+   "declaration is",
+   "25 mars",
+   "impot societes",
+   "declaration provisoire",
+   "cloture decalee",
+   "exercice"
+  ],
+  "mots_ar": [
+   "الضريبة على الشركات",
+   "التصريح السنوي",
+   "25 مارس"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "is-minimum",
+  "titre": "Minimum d'impôt des sociétés",
+  "impot": "IS",
+  "theme": "taux",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quel est le minimum d'impôt dû par une société en perte ?",
+  "reponse": "0,2 % du chiffre d'affaires brut, avec un minimum de 500 DT. Pour les sociétés soumises au taux de 10 % : 0,1 % du chiffre d'affaires, minimum 300 DT.",
+  "detail": [
+   "Il est dû lorsque la société est en perte ou lorsque l'IS calculé est inférieur au minimum.",
+   "La recherche 1 parlait de « CA local TTC » : le texte consolidé dit « chiffre d'affaires brut », à préciser pour le cas des exportations."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "49 II",
+    "label": "Code IRPP/IS art. 49 II"
+   }
+  ],
+  "echeance": "Avec la déclaration annuelle",
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 49 II contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Définition précise de l'assiette (CA brut) à relire.",
+  "mots_cles": [
+   "minimum d'impot",
+   "500 dinars",
+   "300 dinars",
+   "societe en perte",
+   "deficit",
+   "0,2 %"
+  ],
+  "mots_ar": [
+   "الحد الأدنى للضريبة",
+   "500 دينار",
+   "الفصل 49"
+  ]
+ },
+ {
+  "id": "is-taux",
+  "titre": "Taux de l'impôt sur les sociétés",
+  "impot": "IS",
+  "theme": "taux",
+  "contribuables": [
+   "PM"
+  ],
+  "question": "Quel est le taux de l'IS ?",
+  "reponse": "20 % de droit commun. 10 % pour certaines activités (artisanat, agriculture, pêche, certaines coopératives, certains bénéfices d'investissement). 35 % pour des activités listées (paiement, investissement, concessionnaires automobiles...). 40 % pour les banques, établissements financiers et assurances.",
+  "detail": [
+   "Le taux dépend de l'activité réelle et du texte de l'article 49, pas de la seule forme juridique (SARL, SA...).",
+   "Plus-value de l'art. 45 II : taux de 20 %, avec option pour 15 % du prix de cession (LF 2025, art. 37).",
+   "Dates : la LF 2025 (art. 37 §16) applique les taux de 20 % et de 40 % aux bénéfices réalisés à partir du 1er janvier 2024, donc déclarés en 2025. Seule la plus-value des non-résidents non établis (immeubles, titres) vise le 1er janvier 2025.",
+   "Le taux de 15 % a disparu de l'art. 49 : la LF 2025 l'a remplacé par 20 % dans plusieurs dispositions (art. 37)."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "49",
+    "label": "Code IRPP/IS art. 49"
+   },
+   {
+    "code": "LF2025",
+    "num": "37",
+    "label": "LF 2025, art. 37"
+   }
+  ],
+  "echeance": "Déclaration annuelle : voir la fiche ech-is-annuelle",
+  "penalite": null,
+  "exceptions": [
+   "Secteurs à 35 % et 40 % : relire la liste complète de l'art. 49 pour chaque client."
+  ],
+  "sources": [
+   "code-irpp-is-2026",
+   "jort-lf2025"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": "2024-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 49 contrôlé sur le PDF consolidé (26/11/2026) et art. 37 de la LF 2025 relu dans le JORT n° 149 le 27/11/2026 (lecture assistée, à relire). Les listes d'activités à 10 %, 35 % et 40 % sont résumées.",
+  "mots_cles": [
+   "taux is",
+   "impot sur les societes",
+   "20 %",
+   "35 %",
+   "40 %",
+   "10 %",
+   "taux reduit",
+   "article 49",
+   "banque",
+   "assurance"
+  ],
+  "mots_ar": [
+   "الضريبة على الشركات",
+   "نسبة الضريبة",
+   "الفصل 49"
+  ]
+ },
+ {
+  "id": "ech-employeur",
+  "titre": "Déclaration annuelle de l'employeur",
+  "impot": "RAS",
+  "theme": "échéance",
+  "contribuables": [
+   "employeur",
+   "PM",
+   "PF"
+  ],
+  "question": "Quelle est la date limite de la déclaration annuelle de l'employeur ?",
+  "reponse": "Le 30 avril de chaque année, pour les débiteurs de sommes soumises à retenue et les entreprises soumises à l'avance.",
+  "detail": [
+   "Le 30 avril est confirmé par le Code IRPP/IS consolidé (art. 55 III) et par le calendrier DGI d'avril 2026.",
+   "Contradiction levée : la recherche 1 donnait le 28 février, ce qui n'est pas la règle actuelle.",
+   "Le certificat de retenue est, lui, délivré à l'occasion de chaque paiement (art. 55 I)."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "55",
+    "label": "Code IRPP/IS art. 55 III"
+   }
+  ],
+  "echeance": "30 avril de chaque année",
+  "penalite": "Retard ou défaut : CDPF (amendes administratives, art. 81 et suivants selon le cas).",
+  "exceptions": [],
+  "sources": [
+   "code-irpp-is-2026",
+   "form-employeur-2025",
+   "dgi-avril-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 55 III contrôlé sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, à relire).",
+  "mots_cles": [
+   "declaration employeur",
+   "30 avril",
+   "declaration annuelle employeur",
+   "retenue",
+   "salaires"
+  ],
+  "mots_ar": [
+   "تصريح المؤجر",
+   "30 أفريل"
+  ],
+  "calc": "echeances"
+ },
+ {
+  "id": "ras-certificat",
+  "titre": "Certificat de retenue à la source",
+  "impot": "RAS",
+  "theme": "obligation",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quelle est l'obligation du débiteur lors d'une retenue à la source ?",
+  "reponse": "Délivrer un certificat de retenue à l'occasion de chaque paiement, indiquant le bénéficiaire, le montant brut, la retenue et le net.",
+  "detail": [
+   "Le Code prévoit l'élaboration des certificats par la plateforme électronique du ministère (TEJ) ; l'arrêté du 10 mai 2024 précise le champ et le calendrier.",
+   "La déclaration annuelle de l'employeur est au 30 avril (fiche ech-employeur)."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "55 I",
+    "label": "Code IRPP/IS art. 55 I"
+   }
+  ],
+  "echeance": "À chaque paiement",
+  "penalite": null,
+  "exceptions": [],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Art. 55 I confirmé pour le principe ; arrêté du 10 mai 2024 non relu.",
+  "mots_cles": [
+   "certificat de retenue",
+   "tej",
+   "attestation retenue",
+   "retenue a la source"
+  ],
+  "mots_ar": [
+   "شهادة الخصم من المورد",
+   "TEJ"
+  ]
+ },
+ {
+  "id": "ras-non-residents",
+  "titre": "Paiement à un non-résident : quelle retenue ?",
+  "impot": "RAS",
+  "theme": "procédure",
+  "contribuables": [
+   "non_resident",
+   "PM"
+  ],
+  "question": "Une société paie un consultant étranger : quel taux de retenue appliquer ?",
+  "reponse": "Pas de réponse unique : résidence fiscale, établissement stable, nature du revenu, droit interne, puis convention de non-double imposition. Le droit interne prévoit notamment 15 % pour plusieurs rémunérations de non-résidents, mais la convention peut modifier ce taux.",
+  "detail": [
+   "Ordre de raisonnement : résidence fiscale, existence d'un établissement stable, nature du revenu, taux interne (art. 52), convention applicable, justificatif de résidence.",
+   "Un arrêté du 5 juin 2026 a actualisé les critères des juridictions à régime fiscal privilégié : à traiter dans un module séparé."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "52",
+    "label": "Code IRPP/IS art. 52 I b et II"
+   }
+  ],
+  "echeance": "Retenue à chaque paiement, reversement mensuel",
+  "penalite": null,
+  "exceptions": [
+   "Établissements stables, conventions, paradis fiscaux : cas par cas."
+  ],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Méthode de la recherche 2. Taux de l'art. 52 contrôlés ; conventions non traitées.",
+  "mots_cles": [
+   "non resident",
+   "consultant etranger",
+   "convention fiscale",
+   "double imposition",
+   "etablissement stable",
+   "15 %",
+   "paiement a l'etranger"
+  ],
+  "mots_ar": [
+   "غير مقيم",
+   "اتفاقية تفادي الازدواج الضريبي",
+   "المؤسسة القارة"
+  ]
+ },
+ {
+  "id": "ras-taux-art52",
+  "titre": "Retenues à la source : taux de l'article 52",
+  "impot": "RAS",
+  "theme": "taux",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quels sont les taux de retenue à la source de l'article 52 ?",
+  "reponse": "Les taux dépendent de la nature du paiement, du bénéficiaire et de sa résidence : 10 % (honoraires, commissions, loyers, revenus distribués), 15 % (certaines rémunérations de non-résidents, cession d'immeubles), 20 % (capitaux mobiliers, certaines rémunérations de dirigeants, plus-values sur titres), 25 % (gains de jeux), 1,5 % (acquisitions de biens et services au-delà du seuil légal), 2,5 % (cessions d'immeubles, droits sociaux, fonds de commerce).",
+  "detail": [
+   "a) 10 % sur honoraires, commissions, loyers et rémunérations d'activités non commerciales (taux réduits de 3 % ou 5 % selon le bénéficiaire et la nature de la somme).",
+   "b) 15 % sur certaines rémunérations versées à des non-résidents ; b bis) 15 % sur le prix de cession d'immeubles ou de droits assimilés.",
+   "c) 20 % sur les revenus de capitaux mobiliers et certaines rémunérations de dirigeants ; c bis) 10 % sur les revenus distribués ; c ter) 25 % sur les gains de jeux, paris et loteries.",
+   "e) 10 % sur les intérêts de prêts versés à des banques non établies en Tunisie ; e bis) 20 % sur la plus-value de cession de titres.",
+   "f) 2,5 % sur le prix de cession d'immeubles, de droits sociaux ou de fonds de commerce ; g) 1,5 % sur les acquisitions de biens et services, avec taux réduits de 1 % ou 0,5 % dans certains cas ; h) 3 % sur certains montants versés aux prestataires de livraison pour les ventes en ligne.",
+   "Paragraphe II : taux spécifiques pour les non-résidents établis en Tunisie (5 %, 10 %, 15 %) et pour les non-résidents sans déclaration d'existence (15 %, relevé à 25 % dans certains cas).",
+   "Pour une retenue, ne jamais partir du seul mot « fournisseur » : demander la nature du paiement, le bénéficiaire, sa résidence, la qualité du payeur, le montant et le régime du bénéficiaire."
+  ],
+  "articles": [
+   {
+    "code": "IRPP-IS",
+    "num": "52",
+    "label": "Code IRPP/IS art. 52"
+   }
+  ],
+  "echeance": "Reversement dans la déclaration mensuelle",
+  "penalite": "Retenue opérée et non reversée : CDPF art. 82 (jusqu'à 20 %).",
+  "exceptions": [
+   "Conventions de non-double imposition : elles peuvent réduire les taux applicables aux non-résidents.",
+   "Seuils des acquisitions (g) : relever le seuil légal dans le Code."
+  ],
+  "sources": [
+   "code-irpp-is-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Liste de l'art. 52 I contrôlée sur le PDF consolidé de jibaya.tn le 26/11/2026 (lecture assistée, résumé à relire ligne par ligne avant usage client).",
+  "mots_cles": [
+   "retenue a la source",
+   "ras",
+   "article 52",
+   "honoraires",
+   "loyers",
+   "dividendes",
+   "non resident",
+   "marches",
+   "1,5 %",
+   "revenus distribues"
+  ],
+  "mots_ar": [
+   "الخصم من المورد",
+   "الفصل 52",
+   "الأتعاب",
+   "غير مقيم"
+  ]
+ },
+ {
+  "id": "tcl-taux",
+  "titre": "TCL : taxe sur les établissements industriels, commerciaux et professionnels",
+  "impot": "TCL",
+  "theme": "taux",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quel est le taux de la TCL et quand la déclarer ?",
+  "reponse": "0,2 % du chiffre d'affaires brut, 0,1 % pour certaines opérations (notamment certains chiffres d'affaires d'exportation). Déclarée avec la déclaration mensuelle.",
+  "detail": [
+   "Des minima et règles particulières existent selon les situations prévues par le Code de la fiscalité locale.",
+   "Entreprises totalement exportatrices et règles sectorielles : à vérifier au cas par cas."
+  ],
+  "articles": [
+   {
+    "code": "CFL",
+    "num": "37",
+    "label": "Code de la fiscalité locale art. 37"
+   }
+  ],
+  "echeance": "15 (PF), 20 ou 28 (PM) du mois suivant",
+  "penalite": "Retard : CDPF art. 81.",
+  "exceptions": [],
+  "sources": [
+   "cfl-2025"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Taux concordants dans les deux recherches. Édition 2026 du code non repérée (édition 2025 liée).",
+  "mots_cles": [
+   "tcl",
+   "taxe sur les etablissements",
+   "taxe locale",
+   "0,2 %",
+   "0,1 %",
+   "fiscalite locale",
+   "chiffre d'affaires brut"
+  ],
+  "mots_ar": [
+   "المعلوم على المؤسسات",
+   "الجباية المحلية",
+   "0.2 %"
+  ]
+ },
+ {
+  "id": "tfp-taux",
+  "titre": "TFP : taxe de formation professionnelle",
+  "impot": "TFP",
+  "theme": "taux",
+  "contribuables": [
+   "employeur"
+  ],
+  "question": "Quel est le taux de la TFP ?",
+  "reponse": "1 % de la masse salariale brute pour les industries manufacturières, 2 % pour les autres secteurs. Assise mensuellement sur les traitements, salaires et avantages en nature avant déductions sociales.",
+  "detail": [
+   "Entreprises totalement exportatrices et certaines entreprises à avantages de développement régional : exclues dans les conditions légales."
+  ],
+  "articles": [
+   {
+    "code": "Loi 88-145",
+    "num": "",
+    "label": "Loi n° 88-145 et textes modificatifs (article à préciser)"
+   }
+  ],
+  "echeance": "Déclaration mensuelle (15, 20 ou 28 selon le contribuable)",
+  "penalite": "Retard : CDPF art. 81.",
+  "exceptions": [
+   "Vérifier les exclusions pour chaque client exportateur."
+  ],
+  "sources": [
+   "recueil-non-incorpores"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Taux donnés par la recherche 2 uniquement. Recueil 2026 à relire.",
+  "mots_cles": [
+   "tfp",
+   "taxe de formation professionnelle",
+   "formation professionnelle",
+   "1 %",
+   "2 %",
+   "masse salariale"
+  ],
+  "mots_ar": [
+   "معلوم التكوين المهني",
+   "الأجور",
+   "1 %"
+  ]
+ },
+ {
+  "detail": [
+   "Prestataires visés : ceux qui ont déclaré des services en activité principale ou secondaire dans la déclaration d'existence, y compris les professions non commerciales (notes d'honoraires). Ils doivent déposer leur demande d'adhésion auprès de l'opérateur agréé (Tunisie TradeNet).",
+   "Hors champ : contrats, notes de débit et relevés de compte tenant lieu de facture ; services accessoires à l'activité principale (transport lié à la vente, par exemple) s'ils ne sont pas déclarés en activité secondaire.",
+   "Pénalité : 100 à 500 DT par facture papier émise pour une opération obligatoirement électronique, plafonnée à 50 000 DT par ensemble de factures constatées (art. 94 CDPF complété par l'art. 71 LF 2025, applicable depuis le 1er juillet 2025).",
+   "Le droit à déduction de la TVA, des charges et des amortissements du client reste acquis s'il détient une facture papier conforme à l'art. 18 du Code TVA (NC 2/2026).",
+   "La facture électronique porte les mêmes mentions que la facture papier, la signature électronique de l'émetteur et une référence unique attribuée par l'opérateur agréé ; une copie papier est remise sur demande ou pour le transport contrôlé de marchandises."
+  ],
+  "articles": [
+   {
+    "code": "TVA",
+    "num": "18 II ter",
+    "label": "Code TVA art. 18 II ter"
+   },
+   {
+    "code": "LF2026",
+    "num": "53",
+    "label": "LF 2026, art. 53"
+   },
+   {
+    "code": "LF2025",
+    "num": "71",
+    "label": "LF 2025, art. 71 (pénalité, CDPF art. 94)"
+   }
+  ],
+  "echeance": null,
+  "penalite": "100 à 500 DT par facture papier irrégulière, plafond 50 000 DT (CDPF art. 94)",
+  "exceptions": [
+   "Prestataire en cours d'adhésion non finalisée : facture papier tolérée par la note commune n° 2/2026."
+  ],
+  "valid_from": "2026-01-01",
+  "valid_to": null,
+  "verifie_le": "2026-11-27",
+  "mots_cles": [
+   "facture electronique",
+   "e-facture",
+   "efacture",
+   "prestations de services",
+   "tradenet",
+   "ttn",
+   "lf 2026",
+   "notes d'honoraires",
+   "amende 100 a 500"
+  ],
+  "mots_ar": [
+   "الفوترة الإلكترونية",
+   "الفاتورة الإلكترونية",
+   "مسدي الخدمات",
+   "الفصل 53"
+  ],
+  "id": "efacture-lf2026",
+  "titre": "Facturation électronique étendue aux prestations de services",
+  "impot": "TVA",
+  "theme": "nouveauté",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "La facturation électronique est-elle obligatoire pour les prestations de services en 2026 ?",
+  "reponse": "Oui, de façon graduelle : depuis le 1er janvier 2026, l'art. 53 LF 2026 impose la facture électronique aux opérations de prestation de services, en plus des opérations déjà visées (grandes entreprises avec l'État et les collectivités ; médicaments et hydrocarbures entre professionnels, hors détaillants). Seuls les prestataires ayant adhéré au réseau et rempli les conditions sont concernés ; ceux qui ont déposé leur demande sans la finaliser continuent en papier.",
+  "sources": [
+   "jort-lf2026",
+   "nc-efacture-2-2026",
+   "jort-lf2025"
+  ],
+  "statut": "EN_VIGUEUR",
+  "confiance": "OFFICIEL_VERIFIE",
+  "note_verif": "Art. 53 LF 2026 et art. 71 LF 2025 relus dans les JORT n° 148 et n° 149 ; mise en œuvre d'après la note générale n° 2/2026 (lecture assistée, à relire le 27/11/2026)."
+ },
+ {
+  "id": "tva-ras-25",
+  "titre": "Retenue à la source de 25 % sur la TVA",
+  "impot": "TVA",
+  "theme": "taux",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Existe-t-il une retenue à la source sur la TVA ?",
+  "reponse": "Une retenue de 25 % de la TVA est mentionnée à l'article 19 bis du Code TVA pour les débiteurs désignés. Cette règle n'a été relevée que dans la recherche 1 : à vérifier avant usage.",
+  "detail": [
+   "Elle se déclare et se reverse dans la déclaration mensuelle.",
+   "Les débiteurs concernés et les conditions précises sont à relever dans le Code TVA 2026."
+  ],
+  "articles": [
+   {
+    "code": "TVA",
+    "num": "19 bis",
+    "label": "Code TVA art. 19 bis"
+   }
+  ],
+  "echeance": "Déclaration mensuelle",
+  "penalite": "Retenue opérée et non reversée : traitement sévère (CDPF art. 82, jusqu'à 20 %).",
+  "exceptions": [],
+  "sources": [
+   "code-tva-2026"
+  ],
+  "statut": "A_VERIFIER",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "A_VERIFIER",
+  "note_verif": "Source unique (recherche 1). Absente de la recherche 2.",
+  "mots_cles": [
+   "retenue tva",
+   "25 %",
+   "19 bis",
+   "retenue a la source tva"
+  ],
+  "mots_ar": [
+   "الخصم من المورد",
+   "الأداء على القيمة المضافة",
+   "الفصل 19 مكرر"
+  ]
+ },
+ {
+  "id": "tva-taux",
+  "titre": "Taux de TVA : 19 %, 13 % et 7 %",
+  "impot": "TVA",
+  "theme": "taux",
+  "contribuables": [
+   "tous"
+  ],
+  "question": "Quels sont les taux de TVA en Tunisie et comment choisir le bon ?",
+  "reponse": "Taux général de 19 %, taux de 13 % et de 7 % pour les opérations énumérées par le Code. Le taux se détermine par produit ou service, jamais par secteur d'activité.",
+  "detail": [
+   "Les opérations à 13 % et 7 % figurent dans les tableaux annexés au Code TVA (art. 7).",
+   "Le droit à déduction suppose le respect des conditions légales et des pièces justificatives (factures conformes, numérotation continue).",
+   "Régime suspensif pour l'export (art. 11)."
+  ],
+  "articles": [
+   {
+    "code": "TVA",
+    "num": "7",
+    "label": "Code TVA art. 7 et tableaux A et B"
+   },
+   {
+    "code": "TVA",
+    "num": "11",
+    "label": "Code TVA art. 11 (export)"
+   }
+  ],
+  "echeance": "Déclaration mensuelle : voir les fiches d'échéances",
+  "penalite": null,
+  "exceptions": [
+   "Exonérations et suspensions : lire les tableaux du Code pour chaque produit."
+  ],
+  "sources": [
+   "code-tva-2026"
+  ],
+  "statut": "EN_VIGUEUR",
+  "valid_from": null,
+  "valid_to": null,
+  "verifie_le": "2026-11-26",
+  "confiance": "SECONDAIRE",
+  "note_verif": "Taux concordants dans les deux recherches. Code TVA 2026 en arabe : tableaux non relus.",
+  "mots_cles": [
+   "tva",
+   "taxe sur la valeur ajoutee",
+   "19 %",
+   "13 %",
+   "7 %",
+   "taux tva",
+   "ttc",
+   "ht"
+  ],
+  "mots_ar": [
+   "الأداء على القيمة المضافة",
+   "نسب الأداء",
+   "19 %"
+  ],
+  "calc": "tva"
+ }
+]

@@ -1,0 +1,529 @@
+[
+  {
+    "id": "pen-81-spontane",
+    "titre": "Pénalité de retard spontané (CDPF art. 81)",
+    "impot": "CDPF",
+    "theme": "pénalité",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Quelle pénalité pour un impôt payé en retard sans intervention du contrôle ?",
+    "reponse": "1,25 % du montant de l'impôt par mois ou fraction de mois de retard, plus une pénalité fixe de 3 % si le retard dépasse 60 jours. Le total est plafonné au principal.",
+    "detail": [
+      "Le texte vise le paiement fait « de manière spontanée, sans intervention préalable des services de contrôle ».",
+      "Le plafond (pénalités cumulées au plus égales au principal de l'impôt) s'applique depuis le 1er janvier 2024.",
+      "Minimum de perception : 10 DT (art. 86), même si aucun impôt n'est dû.",
+      "Pour compter les mois, voir la fiche pen-calcul-mois (art. 87)."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "81",
+        "label": "CDPF art. 81"
+      },
+      {
+        "code": "CDPF",
+        "num": "86",
+        "label": "CDPF art. 86 (minimum)"
+      }
+    ],
+    "echeance": null,
+    "penalite": "1,25 % par mois ou fraction de mois + 3 % fixe (retard > 60 jours) ; plafond = principal ; minimum 10 DT.",
+    "exceptions": [
+      "Le texte ne précise pas, dans l'extrait lu, si les 60 jours se comptent jusqu'à la date de paiement ou jusqu'à la fin du mois : le calculateur signale les cas limites."
+    ],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": "2024-01-01",
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 81 contrôlé sur le PDF CDPF (mise à jour janvier 2026) de jibaya.tn le 26/11/2026 (lecture assistée, texte arabe partiellement OCR, à relire). Taux de 0,75 % avant la LF 2023 (non encodé).",
+    "mots_cles": [
+      "penalite de retard",
+      "amende",
+      "majoration",
+      "retard de paiement",
+      "1,25",
+      "3 %",
+      "60 jours",
+      "article 81",
+      "sanction"
+    ],
+    "mots_ar": [
+      "خطية التأخير",
+      "خطية قارة",
+      "الفصل 81",
+      "مجلة الحقوق والإجراءات الجبائية"
+    ],
+    "calc": "penalites"
+  },
+  {
+    "id": "pen-82-controle",
+    "titre": "Pénalité de retard constaté après contrôle (CDPF art. 82)",
+    "impot": "CDPF",
+    "theme": "pénalité",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Quelle pénalité quand le retard est constaté après l'intervention du contrôle fiscal ?",
+    "reponse": "2,25 % par mois ou fraction de mois, plus une pénalité fixe de 10 %, portée à 20 % dans certains cas (notamment en cas de notification des résultats de vérification). Même plafond que l'article 81 : le principal.",
+    "detail": [
+      "Le taux de 20 % a vu son champ réduit à partir du 1er janvier 2024 (note de bas de page du Code).",
+      "Reconnaissance de dette suivie d'un paiement sous 30 jours : taux ramené à 1,25 % et pénalité fixe réduite de moitié (information de la recherche 1, à vérifier dans le texte).",
+      "Les retenues à la source opérées et non reversées, la TVA déclarée et non payée et la minoration du chiffre d'affaires d'au moins 30 % figurent parmi les cas sévères cités par la recherche 1."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "82",
+        "label": "CDPF art. 82"
+      }
+    ],
+    "echeance": null,
+    "penalite": "2,25 % par mois ou fraction + 10 % fixe (20 % dans certains cas) ; plafond = principal ; minimum 10 DT.",
+    "exceptions": [
+      "Cas à 20 % : lire le texte et la note de bas de page avant de conseiller un client."
+    ],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": "2024-01-01",
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 82 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée, à relire). Liste exacte des cas à 20 % non relevée.",
+    "mots_cles": [
+      "penalite controle",
+      "verification fiscale",
+      "2,25",
+      "10 %",
+      "20 %",
+      "article 82",
+      "amende controle",
+      "reconnaissance de dette"
+    ],
+    "mots_ar": [
+      "خطية التأخير",
+      "المراجعة الجبائية",
+      "الفصل 82"
+    ],
+    "calc": "penalites"
+  },
+  {
+    "id": "pen-86-minimum",
+    "titre": "Minimum de perception des pénalités (CDPF art. 86)",
+    "impot": "CDPF",
+    "theme": "pénalité",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Existe-t-il un montant minimum pour les pénalités de retard ?",
+    "reponse": "Oui : 10 DT pour les pénalités des articles 81, 82 et 85, dus même lorsqu'aucun impôt n'est exigible.",
+    "detail": [
+      "Une ancienne rédaction prévoyait 5 DT. Le texte consolidé de janvier 2026 indique 10 DT.",
+      "Le calculateur de l'app applique d'abord le plafond au principal, puis le minimum."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "86",
+        "label": "CDPF art. 86"
+      }
+    ],
+    "echeance": null,
+    "penalite": "Minimum 10 DT.",
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Contradiction 5 / 10 DT levée par la lecture du CDPF janvier 2026 (lecture assistée, à relire). Date d'entrée en vigueur du minimum de 10 DT non relevée.",
+    "mots_cles": [
+      "minimum",
+      "10 dinars",
+      "article 86",
+      "montant minimum penalite",
+      "5 dinars"
+    ],
+    "mots_ar": [
+      "الفصل 86",
+      "المبلغ الأدنى لخطية التأخير"
+    ],
+    "calc": "penalites"
+  },
+  {
+    "id": "pen-calcul-mois",
+    "titre": "Comment compter les mois de retard (CDPF art. 87)",
+    "impot": "CDPF",
+    "theme": "procédure",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Comment se calcule le nombre de mois de retard pour les pénalités ?",
+    "reponse": "Le retard court à partir du lendemain de l'échéance légale et jusqu'à la fin du mois du paiement (ou de la reconnaissance de dette, ou de la notification des résultats de vérification). Tout mois commencé compte pour un mois entier.",
+    "detail": [
+      "Exemple (note commune 13/2019, relayée par la recherche 1) : échéance le 28 novembre, paiement le 31 mars. Le retard commence le 29 novembre : novembre, décembre, janvier, février, mars, soit 5 mois.",
+      "Autre exemple, par application directe de l'art. 87 (non issu d'une note) : échéance le 28 novembre, paiement le 5 décembre. Novembre (du 29 au 30) et décembre comptent chacun pour un mois : 2 mois.",
+      "Les périodes de report, de suspension ou de prorogation des opérations de vérification, décidées à l'initiative de l'administration, sont exclues du calcul."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "87",
+        "label": "CDPF art. 87"
+      }
+    ],
+    "echeance": null,
+    "penalite": null,
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 87 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée, à relire). L'exemple chiffré de la note commune 13/2019 vient de la recherche 1 (non relu à la source).",
+    "mots_cles": [
+      "calcul mois de retard",
+      "fraction de mois",
+      "mois entame",
+      "article 87",
+      "debut du retard",
+      "decompte"
+    ],
+    "mots_ar": [
+      "الفصل 87",
+      "احتساب مدة التأخير",
+      "جزء من الشهر"
+    ],
+    "calc": "penalites"
+  },
+  {
+    "id": "pen-81bis-papier",
+    "titre": "Amende pour dépôt papier alors que la télédéclaration est obligatoire (art. 81 bis)",
+    "impot": "CDPF",
+    "theme": "pénalité",
+    "contribuables": [
+      "PM"
+    ],
+    "question": "Quelle amende si un contribuable tenu de télédéclarer dépose sur papier ?",
+    "reponse": "Une amende de 0,1 % de l'impôt dû, comprise entre 200 et 2 000 DT par déclaration.",
+    "detail": [
+      "Ce chiffrage vient d'une source privée (Iberis) relayée par la recherche 1 : à contrôler dans le CDPF avant usage.",
+      "L'article 81 bis est confirmé par la documentation officielle sur la télédéclaration."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "81 bis",
+        "label": "CDPF art. 81 bis"
+      }
+    ],
+    "echeance": null,
+    "penalite": "0,1 % de l'impôt dû, de 200 à 2 000 DT par déclaration.",
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "A_VERIFIER",
+    "note_verif": "Montants non relus dans le CDPF consolidé.",
+    "mots_cles": [
+      "81 bis",
+      "depot papier",
+      "teledeclaration obligatoire",
+      "amende teledeclaration"
+    ],
+    "mots_ar": [
+      "الفصل 81 مكرر",
+      "التصريح عن بعد"
+    ]
+  },
+  {
+    "id": "ctrl-reponse-44",
+    "titre": "Réponse aux résultats d'une vérification fiscale (CDPF art. 44)",
+    "impot": "CDPF",
+    "theme": "contrôle",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "De combien de temps dispose le contribuable pour répondre aux résultats de la vérification ?",
+    "reponse": "45 jours à compter de la notification, par écrit.",
+    "detail": [
+      "Les anciennes éditions et certaines sources indiquent 30 jours : le texte consolidé de janvier 2026 indique 45 jours (article modifié par l'art. 31 de la loi n° 2014-59).",
+      "Sans réponse dans le délai, les résultats deviennent définitifs et une taxation d'office est possible (art. 45 et 47).",
+      "Taxation d'office : le recours devant le tribunal de première instance doit être exercé dans les 60 jours (art. 55 CDPF, selon la recherche 2)."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "44",
+        "label": "CDPF art. 44"
+      }
+    ],
+    "echeance": "45 jours après la notification",
+    "penalite": null,
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 44 contrôlé sur le PDF CDPF de jibaya.tn le 26/11/2026 (lecture assistée). Délais des art. 45, 47 et 55 non relus.",
+    "mots_cles": [
+      "reponse verification",
+      "controle fiscal",
+      "45 jours",
+      "notification",
+      "taxation d'office",
+      "article 44",
+      "verification approfondie"
+    ],
+    "mots_ar": [
+      "الفصل 44",
+      "نتائج المراجعة الجبائية",
+      "45 يوما",
+      "التوظيف الإجباري"
+    ]
+  },
+  {
+    "id": "ctrl-verification-delais",
+    "titre": "Délais de la vérification approfondie (CDPF art. 39 et 40)",
+    "impot": "CDPF",
+    "theme": "contrôle",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Quels sont les délais de la vérification approfondie ?",
+    "reponse": "Avis préalable d'au moins 15 jours avant le début. Durée : 6 mois avec comptabilité conforme, 1 an sinon. Les interruptions sont limitées à 60 jours.",
+    "detail": [
+      "Prorogation possible de 180 jours pour obtenir des renseignements d'un État conventionné.",
+      "Vérification ponctuelle : délais de 30 et 60 jours selon le cas (art. 41 ter)."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "39",
+        "label": "CDPF art. 39"
+      },
+      {
+        "code": "CDPF",
+        "num": "40",
+        "label": "CDPF art. 40"
+      }
+    ],
+    "echeance": null,
+    "penalite": null,
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "SECONDAIRE",
+    "note_verif": "Source : recherche 1 (cabinet privé). Non relu dans le texte consolidé 2026.",
+    "mots_cles": [
+      "verification approfondie",
+      "avis de verification",
+      "duree du controle",
+      "controle fiscal",
+      "6 mois",
+      "1 an"
+    ],
+    "mots_ar": [
+      "المراجعة المعمقة",
+      "الفصل 39",
+      "الفصل 40"
+    ]
+  },
+  {
+    "id": "ctrl-prescription",
+    "titre": "Prescription fiscale : délai de reprise et restitution",
+    "impot": "CDPF",
+    "theme": "contrôle",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Quel est le délai de prescription (reprise) de l'administration et celui de restitution ?",
+    "reponse": "Reprise : 4 ans pour les impôts déclarés, 10 ans pour les impôts non déclarés. Restitution d'impôt indûment payé : 3 ans.",
+    "detail": [
+      "Cas particuliers : 6 ans pour certains impôts déclarés dont le montant n'excède pas le minimum d'impôt ; 10 ans pour les droits de timbre.",
+      "La prescription peut être interrompue (notification de vérification, actes de procédure, art. 27). Distinguer prescription théorique et prescription après interruption.",
+      "Exercice décalé : le délai se calcule à partir de l'année civile de clôture."
+    ],
+    "articles": [
+      {
+        "code": "CDPF",
+        "num": "19",
+        "label": "CDPF art. 19"
+      },
+      {
+        "code": "CDPF",
+        "num": "27",
+        "label": "CDPF art. 27"
+      },
+      {
+        "code": "CDPF",
+        "num": "28",
+        "label": "CDPF art. 28"
+      }
+    ],
+    "echeance": null,
+    "penalite": null,
+    "exceptions": [],
+    "sources": [
+      "cdpf-2026"
+    ],
+    "statut": "EN_VIGUEUR",
+    "valid_from": null,
+    "valid_to": null,
+    "verifie_le": "2026-11-26",
+    "confiance": "SECONDAIRE",
+    "note_verif": "Recoupement des deux recherches (FAQ du ministère). Non relu dans le texte consolidé 2026.",
+    "mots_cles": [
+      "prescription",
+      "delai de reprise",
+      "4 ans",
+      "10 ans",
+      "restitution",
+      "interruption",
+      "article 19",
+      "article 28"
+    ],
+    "mots_ar": [
+      "التقادم",
+      "الفصل 19",
+      "الفصل 28",
+      "استرجاع الأداء"
+    ]
+  },
+  {
+    "detail": [
+      "Dettes mises en recouvrement avant le 1er janvier 2026 (ou après, suite à un contrôle ou une taxation d'office notifiés avant le 20 juin 2026 pour des déclarations échues avant le 31 octobre 2025, ou suite à un jugement) : abandon des pénalités de contrôle et de retard de recouvrement et des frais de poursuite, contre paiement du principal en une fois ou souscription d'un échéancier avec le premier terme payé avant le 30 juin 2026.",
+      "Pénalités administratives (dernier alinéa de l'art. 32 et art. 83 à 85 CDPF) mises en recouvrement avant le 20 juin 2026 : abandon de 50 % et des frais de poursuite, contre paiement des 50 % restants ou échéancier.",
+      "Déclarations omises ou rectificatives, y compris celles déposées après intervention du contrôle : abandon des pénalités des art. 81, 82 et 85, à condition de déposer avant fin septembre 2026 et de payer tout le principal au dépôt (ou lors de l'enregistrement).",
+      "Les règles de l'échéancier restent vivantes : voir la fiche pen-echeancier-art69.",
+      "L'UTICA propose de prolonger l'abandon jusqu'à fin 2028 : simple proposition, non adoptée."
+    ],
+    "articles": [
+      {
+        "code": "LF2026",
+        "num": "69",
+        "label": "LF 2026, art. 69"
+      }
+    ],
+    "echeance": "30 juin 2026 (dettes) ; 30 septembre 2026 (déclarations omises ou rectificatives)",
+    "penalite": null,
+    "exceptions": [
+      "Les dettes déjà couvertes par un échéancier d'une mesure antérieure étaient exclues."
+    ],
+    "valid_from": "2026-01-01",
+    "valid_to": "2026-09-30",
+    "verifie_le": "2026-11-27",
+    "mots_cles": [
+      "amnistie",
+      "abandon des penalites",
+      "mesure transitoire",
+      "echeancier",
+      "lf 2026",
+      "reconciliation fiscale",
+      "article 69",
+      "30 juin 2026"
+    ],
+    "mots_ar": [
+      "التخلي عن الخطايا",
+      "تسوية الديون الجبائية",
+      "الفصل 69",
+      "روزنامة"
+    ],
+    "id": "pen-amnistie-lf2026",
+    "titre": "Abandon des pénalités de la LF 2026 (adhésion terminée)",
+    "impot": "CDPF",
+    "theme": "nouveauté",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Que prévoyait l'art. 69 LF 2026 pour les pénalités et dettes fiscales, et est-ce encore possible d'y adhérer ?",
+    "reponse": "Non, l'adhésion est terminée : 30 juin 2026 pour les dettes et pénalités déjà mises en recouvrement, fin septembre 2026 pour les déclarations omises ou rectificatives. L'art. 69 prévoyait l'abandon total des pénalités de contrôle, des pénalités de retard de recouvrement et des frais de poursuite, l'abandon de 50 % des pénalités administratives, et l'abandon des pénalités des art. 81, 82 et 85 du CDPF pour les déclarations échues avant le 31 octobre 2025 et déposées du 1er janvier au 30 septembre 2026 avec paiement du principal.",
+    "sources": [
+      "jort-lf2026",
+      "nc-amnistie-4-2026"
+    ],
+    "statut": "EXPIRE",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 69 relu dans le JORT n° 148 et recoupé avec la note générale n° 4/2026 le 27/11/2026 (lecture assistée, à relire). À conserver pour reconstituer des dossiers 2026 : ne jamais l'appliquer à une autre période."
+  },
+  {
+    "detail": [
+      "Le calendrier de paiement est fixé par arrêté du ministre des Finances du 30 décembre 2025, selon la catégorie du débiteur et le montant restant.",
+      "Sur demande motivée au receveur des finances, la durée peut être prolongée, sans dépasser 5 ans au total.",
+      "L'abandon ne donne lieu à aucune restitution ni révision de l'écriture comptable des sommes déjà payées, sauf jugement définitif.",
+      "Le contribuable garde ses droits de recours et de restitution des impôts payés en trop."
+    ],
+    "articles": [
+      {
+        "code": "LF2026",
+        "num": "69 I (5) et (6)",
+        "label": "LF 2026, art. 69 I §§ 3 à 8"
+      }
+    ],
+    "echeance": null,
+    "penalite": "1,25 % par mois ou fraction de mois sur chaque terme impayé",
+    "exceptions": [
+      "Pour les dossiers antérieurs à 2026 : ne pas confondre avec des dispositifs plus anciens."
+    ],
+    "valid_from": "2026-01-01",
+    "valid_to": null,
+    "verifie_le": "2026-11-27",
+    "mots_cles": [
+      "echeancier",
+      "calendrier de paiement",
+      "1,25 %",
+      "120 jours",
+      "5 ans",
+      "poursuites",
+      "lf 2026",
+      "article 69"
+    ],
+    "mots_ar": [
+      "روزنامة الدفع",
+      "خطية تأخير",
+      "الفصل 69",
+      "120 يوما"
+    ],
+    "id": "pen-echeancier-art69",
+    "titre": "Échéancier de l'art. 69 LF 2026 : règles en cours",
+    "impot": "CDPF",
+    "theme": "procédure",
+    "contribuables": [
+      "tous"
+    ],
+    "question": "Quelles règles s'appliquent à un contribuable qui a souscrit un échéancier au titre de l'art. 69 LF 2026 ?",
+    "reponse": "L'échéancier court jusqu'à 5 ans, en termes trimestriels. Tant que les termes sont payés à l'échéance, les poursuites sont suspendues. Un terme non payé entraîne une pénalité de 1,25 % par mois ou fraction de mois de retard, et la reprise des poursuites. L'avantage de l'abandon est perdu 120 jours après la dernière échéance du calendrier si des sommes restent impayées.",
+    "sources": [
+      "jort-lf2026",
+      "nc-amnistie-4-2026"
+    ],
+    "statut": "TRANSITOIRE",
+    "confiance": "OFFICIEL_VERIFIE",
+    "note_verif": "Art. 69 I §§ 3 à 8 relus dans le JORT n° 148 le 27/11/2026 (lecture assistée, à relire). L'arrêté du 30/12/2025 n'a pas été lu."
+  }
+]

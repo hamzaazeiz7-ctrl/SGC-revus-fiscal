@@ -1,0 +1,45 @@
+{
+  "version": "2026.11.26-m1",
+  "penalites": [
+    {
+      "id": "cdpf-81-82-2024",
+      "valid_from": "2024-01-01",
+      "valid_to": null,
+      "statut": "EN_VIGUEUR",
+      "spontane": { "taux_mensuel_pct": 1.25, "fixe_pct": 3, "fixe_apres_jours": 60 },
+      "controle": { "taux_mensuel_pct": 2.25, "fixe_pct": 10, "fixe_majore_pct": 20 },
+      "reconnaissance_30j": { "taux_mensuel_pct": 1.25, "fixe_pct": 5, "confiance": "SECONDAIRE" },
+      "plafond": "principal",
+      "minimum_dt": 10,
+      "articles": "CDPF art. 81, 82, 86, 87",
+      "source": "CDPF consolidé janvier 2026 (jibaya.tn), lecture assistée le 26/11/2026"
+    }
+  ],
+  "tva_taux": [
+    { "taux": 19, "libelle": "Taux général" },
+    { "taux": 13, "libelle": "Taux intermédiaire (opérations énumérées)" },
+    { "taux": 7, "libelle": "Taux réduit (opérations énumérées)" }
+  ],
+  "jours_feries": [
+    { "date": "2026-01-01", "label": "Jour de l'An", "type": "fixe", "confirme": true },
+    { "date": "2026-03-20", "label": "Fête de l'Indépendance", "type": "fixe", "confirme": true },
+    { "date": "2026-04-09", "label": "Fête des Martyrs", "type": "fixe", "confirme": true },
+    { "date": "2026-05-01", "label": "Fête du Travail", "type": "fixe", "confirme": true },
+    { "date": "2026-07-25", "label": "Fête de la République", "type": "fixe", "confirme": true },
+    { "date": "2026-08-13", "label": "Fête de la Femme", "type": "fixe", "confirme": true },
+    { "date": "2026-10-15", "label": "Fête de l'Évacuation", "type": "fixe", "confirme": true },
+    { "date": "2026-12-17", "label": "Fête de la Révolution et de la Jeunesse", "type": "fixe", "confirme": true },
+    { "date": "2026-08-25", "label": "Mouled (prévisionnel)", "type": "religieux", "confirme": false },
+    { "date": "2027-01-01", "label": "Jour de l'An", "type": "fixe", "confirme": true },
+    { "date": "2027-03-20", "label": "Fête de l'Indépendance", "type": "fixe", "confirme": true },
+    { "date": "2027-04-09", "label": "Fête des Martyrs", "type": "fixe", "confirme": true },
+    { "date": "2027-05-01", "label": "Fête du Travail", "type": "fixe", "confirme": true },
+    { "date": "2027-07-25", "label": "Fête de la République", "type": "fixe", "confirme": true },
+    { "date": "2027-08-13", "label": "Fête de la Femme", "type": "fixe", "confirme": true },
+    { "date": "2027-10-15", "label": "Fête de l'Évacuation", "type": "fixe", "confirme": true },
+    { "date": "2027-12-17", "label": "Fête de la Révolution et de la Jeunesse", "type": "fixe", "confirme": true },
+    { "date": "2027-03-09", "label": "Aïd el-Fitr (prévisionnel)", "type": "religieux", "confirme": false },
+    { "date": "2027-08-14", "label": "Mouled (prévisionnel)", "type": "religieux", "confirme": false }
+  ],
+  "jours_feries_note": "Jours fériés fixes : décret présidentiel n° 223 du 7/12/2021 (liste citée par la presse). Fêtes religieuses : dates prévisionnelles, à confirmer par annonce officielle ; ajoutez ou corrigez dans Plus > Jours fériés."
+}
